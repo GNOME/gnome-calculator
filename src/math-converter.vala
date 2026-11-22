@@ -241,13 +241,13 @@ public class MathConverter : Gtk.Box
         insert_text (fixed_serializer.get_radix ().to_string (), false);
     }
 
-    public void insert_dms ()
+    public void insert_dms (int start_index)
     {
         var entry = to_entry.has_focus ? to_entry : from_entry;
         if (entry == from_entry)
             from_entry.grab_focus ();
         string[] dms = {"°", "′", "″"};
-        for (var i = 0; i < 3; i++)
+        for (var i = start_index; i < 3; i++)
             if (!entry.buffer.text.contains (dms[i]))
             {
                 entry.buffer.delete_selection (true, true);
@@ -632,12 +632,13 @@ public class MathConverter : Gtk.Box
         var str = entry.buffer.text.strip ();
         if (fixed_serializer.get_radix () != '.')
             str = str.replace (fixed_serializer.get_radix ().to_string (), ".");
+        var combo = entry == from_entry ? from_combo : to_combo;
+        var unit = combo.selected_item as Unit;
+        if (unit.name == "foot" || unit.name == "foot-inch")
+            return set_from_foot_inch (str);
         var number_base = 10;
         if (category == "numberbase")
-        {
-            var combo = entry == from_entry ? from_combo : to_combo;
-            number_base = int.parse ((combo.selected_item as Unit)?.name);
-        }
+            number_base = int.parse (unit.name);
         if (str.has_suffix ("π"))
         {
             if (str == "π")
@@ -656,7 +657,15 @@ public class MathConverter : Gtk.Box
     {
         var number = entry == from_entry ? from_number : to_number;
         var combo = entry == from_entry ? from_combo : to_combo;
-        if ((combo.selected_item as Unit)?.name == "dms")
+        var unit = combo.selected_item as Unit;
+        if (unit.name == "foot-inch")
+        {
+            if (serializer == fixed_serializer && number.is_zero ())
+                entry.buffer.text = serializer.to_string (number);
+            else
+                entry.buffer.text = to_foot_inch_string (number, serializer);
+        }
+        else if (unit.name == "dms")
         {
             if (serializer == fixed_serializer && number.is_zero ())
                 entry.buffer.text = serializer.to_string (number);
@@ -665,7 +674,7 @@ public class MathConverter : Gtk.Box
         }
         else if (category == "numberbase")
         {
-            var number_base = int.parse ((combo.selected_item as Unit)?.name);
+            var number_base = int.parse (unit.name);
             var original_base = serializer.get_base ();
             var original_representation_base = serializer.get_representation_base ();
             serializer.set_base (number_base);
@@ -677,6 +686,46 @@ public class MathConverter : Gtk.Box
         }
         else
             entry.buffer.text = serializer.to_string (number);
+    }
+
+    private Number? set_from_foot_inch (string s)
+    {
+        var str = s.replace ("′", "'").replace ("’", "'");
+        str = str.replace ("''", "\"").replace ("″", "\"").replace ("”", "\"");
+
+        var foot_index = str.index_of_char ('\'');
+        if (foot_index < 0)
+            return mp_set_from_string (str);
+        var feet = mp_set_from_string (str.substring (0, foot_index));
+        if (feet == null)
+            return null;
+        var inch_start = foot_index;
+        unichar c;
+        str.get_next_char (ref inch_start, out c);
+
+        if (str[inch_start] == '\0')
+            return feet;
+        var inch_index = str.index_of_char ('"', inch_start);
+        if (inch_index < 0)
+            inch_index = str.length;
+        var inches = mp_set_from_string (str.substring (inch_start, inch_index - inch_start));
+        if (inches == null)
+            return null;
+        feet = feet.add (inches.divide_integer (12));
+        str.get_next_char (ref inch_index, out c);
+
+        /* Skip over second marker and expect no more characters */
+        if (str[inch_index] == '\0')
+            return feet;
+        else
+            return null;
+    }
+
+    private string to_foot_inch_string (Number number, Serializer serializer)
+    {
+        var feet = serializer.to_string (number.integer_component ());
+        var inches = serializer.to_string (number.fractional_component ().multiply_integer (12));
+        return "%s′%s″".printf (feet, inches);
     }
 
     [GtkCallback]

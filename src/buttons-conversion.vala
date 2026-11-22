@@ -46,7 +46,7 @@ public class ConversionButtonPanel : Adw.Bin
         {"insert-general",       on_insert,              "s"},
         {"insert-digit",         on_insert_digit,        "i"},
         {"insert-numeric-point", on_insert_numeric_point    },
-        {"insert-dms",           on_insert_dms              },
+        {"insert-dms",           on_insert_dms,          "i"},
         {"change-sign",          on_change_sign             },
         {"rate-details",         on_rate_details            },
         {"clear",                on_clear                   },
@@ -96,9 +96,9 @@ public class ConversionButtonPanel : Adw.Bin
         converter.insert_numeric_point ();
     }
 
-    private void on_insert_dms ()
+    private void on_insert_dms (SimpleAction action, Variant? param)
     {
-        converter.insert_dms ();
+        converter.insert_dms (param.get_int32 ());
     }
 
     private void on_change_sign ()
@@ -178,16 +178,18 @@ public class ConversionButtonPanel : Adw.Bin
         else
             hex_buttons.visible = false;
 
-        if (category == "angle" && (unit == "degree" || unit == "dms"))
+        if (unit == "foot" || unit == "foot-inch")
             calc_mutable_button.pages.select_item (0, true);
-        else if (category == "angle" && unit == "radian")
+        else if (unit == "degree" || unit == "dms")
             calc_mutable_button.pages.select_item (1, true);
-        else if (category == "temperature" || category == "numberbase")
+        else if (unit == "radian")
             calc_mutable_button.pages.select_item (2, true);
-        else if (category == "currency")
+        else if (category == "temperature" || category == "numberbase")
             calc_mutable_button.pages.select_item (3, true);
-        else
+        else if (category == "currency")
             calc_mutable_button.pages.select_item (4, true);
+        else
+            calc_mutable_button.pages.select_item (5, true);
     }
 
     [GtkCallback]

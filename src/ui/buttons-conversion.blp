@@ -504,11 +504,24 @@ template $ConversionButtonPanel: Adw.Bin {
     }
 
     Stack calc_mutable_button {
+      Button calc_foot_inch_button {
+        label: "‎′ ″";
+        focus-on-click: false;
+        tooltip-text: _("Feet and Inches");
+        action-name: "cal.insert-dms";
+        action-target: "1";
+
+        styles [
+          "function-button",
+        ]
+      }
+
       Button calc_dms_button {
         label: "‎° ′ ″";
         focus-on-click: false;
         tooltip-text: _("Degrees, Minutes, Seconds");
         action-name: "cal.insert-dms";
+        action-target: "0";
 
         styles [
           "function-button",

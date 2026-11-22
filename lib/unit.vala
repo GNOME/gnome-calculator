@@ -56,6 +56,7 @@ public class UnitManager : Object
         length_category.add_unit (new Unit ("meter", _("Meters"), "x", "x", dpgettext2 (null, "unit-symbols", "meter,meters,m")));
         length_category.add_unit (new Unit ("yard", _("Yards"), "0.9144x", "x/0.9144", dpgettext2 (null, "unit-symbols", "yard,yards,yd")));
         length_category.add_unit (new Unit ("foot", _("Feet"), "0.3048x", "x/0.3048", dpgettext2 (null, "unit-symbols", "foot,feet,ft")));
+        length_category.add_unit (new Unit ("foot-inch", _("Feet and Inches"), "0.3048x", "x/0.3048", ""));
         length_category.add_unit (new Unit ("inch", _("Inches"), "0.0254x", "x/0.0254", dpgettext2 (null, "unit-symbols", "inch,inches,in")));
         length_category.add_unit (new Unit ("centimeter", _("Centimeters"), "x/100", "100x", dpgettext2 (null, "unit-symbols", "centimeter,centimeters,cm,cms")));
         length_category.add_unit (new Unit ("millimeter", _("Millimeters"), "x/1000", "1000x", dpgettext2 (null, "unit-symbols", "millimeter,millimeters,mm")));
