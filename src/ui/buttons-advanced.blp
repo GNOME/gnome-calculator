@@ -416,15 +416,15 @@ template $AdvancedButtonPanel: Adw.BreakpointBin {
         }
       }
 
-      Button calc_percentage_button {
-        label: "%";
+      Button calc_scientific_exponent_button {
+        label: "E";
         focus-on-click: false;
-        tooltip-text: _("Percentage [%]");
-        action-name: "cal.insert-general";
-        action-target: "'%'";
+        tooltip-text: _("Scientific Exponent");
+        action-name: "cal.insert-alpha";
+        action-target: "'E'";
 
         styles [
-          "percent-button",
+          "function-button",
         ]
 
         layout {

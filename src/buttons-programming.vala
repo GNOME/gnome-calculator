@@ -28,6 +28,8 @@ public class ProgrammingButtonPanel : Adw.BreakpointBin
     private unowned Gtk.Grid hex_buttons;
 
     [GtkChild]
+    private unowned Gtk.Button calc_scientific_exponent_button;
+    [GtkChild]
     private unowned Gtk.Button calc_numeric_point_button;
     [GtkChild]
     private unowned Gtk.MenuButton calc_memory_button;
@@ -194,6 +196,8 @@ public class ProgrammingButtonPanel : Adw.BreakpointBin
             button.action_name = i < buttons.programming_base ? "cal.insert-digit" : null;
             i++;
         }
+        var button = calc_scientific_exponent_button;
+        button.action_name = buttons.programming_base == 10 ? "cal.insert-alpha" : null;
     }
 
     private void word_size_changed_cb ()

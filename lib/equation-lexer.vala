@@ -589,7 +589,12 @@ public class Lexer : Object
         else if (check_if_literal_base ())
             return insert_hex ();
         else if (type == LexerTokenType.PL_HEX)
+        {
+            var token = insert_scientific_exponent ();
+            if (token != null)
+                return token;
             return insert_hex_dec ();
+        }
         else
         {
             prelexer.roll_back ();
@@ -653,7 +658,12 @@ public class Lexer : Object
             if (type == LexerTokenType.PL_DEGREE)
                 return insert_token (LexerTokenType.NUMBER);
             else if (type == LexerTokenType.PL_HEX)
+            {
+                var token = insert_scientific_exponent ();
+                if (token != null)
+                    return token;
                 return insert_decimal_hex ();
+            }
             else if (type == LexerTokenType.PL_SUB_DIGIT)
             {
                 while (prelexer.get_next_token () == LexerTokenType.PL_SUB_DIGIT);
@@ -772,6 +782,45 @@ public class Lexer : Object
         prelexer.roll_back ();
 
         return insert_token (LexerTokenType.NUMBER);
+    }
+
+    private LexerToken? insert_scientific_exponent ()
+    {
+        var text = prelexer.get_marked_substring ();
+        if (number_base != 10 || !text.has_suffix ("E"))
+            return null;
+
+        var type = prelexer.get_next_token ();
+        if (type == LexerTokenType.PL_DIGIT)
+        {
+            while (type == LexerTokenType.PL_DIGIT || type == LexerTokenType.PL_HEX)
+                type = prelexer.get_next_token ();
+            if (type == LexerTokenType.PL_DECIMAL)
+                return insert_decimal_hex ();
+            /* Allow a subdigit suffix */
+            while (type == LexerTokenType.PL_SUB_DIGIT)
+                type = prelexer.get_next_token ();
+            prelexer.roll_back ();
+            return insert_token (LexerTokenType.NUMBER);
+        }
+        else if (type == LexerTokenType.ADD || type == LexerTokenType.SUBTRACT)
+        {
+            type = prelexer.get_next_token ();
+            if (type != LexerTokenType.PL_DIGIT)
+            {
+                prelexer.roll_back ();
+                prelexer.roll_back ();
+                return null;
+            }
+            while ((type = prelexer.get_next_token ()) == LexerTokenType.PL_DIGIT);
+            prelexer.roll_back ();
+            return insert_token (LexerTokenType.NUMBER);
+        }
+        else
+        {
+            prelexer.roll_back ();
+            return null;
+        }
     }
 
     private LexerToken insert_letter ()

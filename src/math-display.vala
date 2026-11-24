@@ -320,9 +320,6 @@ public class MathDisplay : Gtk.Box
             case Gdk.Key.bracketright:
                 equation.insert ("⌉");
                 return true;
-            case Gdk.Key.e:
-                equation.insert_exponent ("×10");
-                return true;
             case Gdk.Key.f:
                 equation.factorize ();
                 return true;

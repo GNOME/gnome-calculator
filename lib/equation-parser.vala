@@ -213,6 +213,29 @@ public class ConstantNode : ParseNode
         if (!parser.check_budget ())
             return null;
 
+        if (parser.number_base == 10)
+        {
+            var array = token().text.split ("E");
+            if (array.length == 2 && !array[0].has_suffix (".") && !array[1].contains (".")
+                && !array[0].has_prefix ("0x") && array[1].valid_char (array[1].length - 1))
+            {
+                var number = mp_set_from_string (array[0]);
+                if (number != null)
+                {
+                    var exponent = mp_set_from_string (array[1]);
+                    number = number.multiply (new Number.integer (10).xpowy (exponent));
+
+                    /* check for errors */
+                    Number.check_flags ();
+                    if (Number.error != null)
+                    {
+                        parser.set_error (ErrorCode.MP, Number.error, token().start_index, token().end_index);
+                        Number.error = null;
+                    }
+                    return number;
+                }
+            }
+        }
         return mp_set_from_string (token().text, parser.number_base);
     }
 }

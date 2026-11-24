@@ -385,6 +385,17 @@ private void test_equations ()
     test ("2×10^3", "2000", 0);
     test ("2×10^−3", "0.002", 0);
 
+    /* Scientific notation using E */
+    enable_conversions = true;
+    test ("2E3", "2000", 0);
+    test ("2E+3", "2000", 0);
+    test ("2E-3", "0.002", 0);
+    test ("2E+3÷2E-3", "1000000", 0);
+    test ("2E3₁₆", "739", 0);
+    test ("0x2E3", "739", 0);
+    test ("2EB in bytes", "2000000000000000000", 0);
+
+    enable_conversions = false;
     test ("x", "2", 0);
     test ("y", "3", 0);
     test ("z", "", ErrorCode.UNKNOWN_VARIABLE);
