@@ -18,42 +18,46 @@ template $MathConverter: Box {
     hexpand: true;
     vexpand: true;
 
-    TextView from_entry {
-      accepts-tab: false;
-      wrap-mode: char;
-      input-hints: no_emoji | no_spellcheck | inhibit_osk;
-      notify::has-focus => $from_entry_focus_cb();
+    ScrolledWindow {
+      propagate-natural-height: true;
 
-      GestureClick {
-        button: 0;
-        exclusive: true;
-        propagation-phase: capture;
-        pressed => $from_entry_click_cb();
-      }
+      TextView from_entry {
+        accepts-tab: false;
+        wrap-mode: char;
+        input-hints: no_emoji | no_spellcheck | inhibit_osk;
+        notify::has-focus => $from_entry_focus_cb();
 
-      ShortcutController {
-        scope: local;
-
-        Shortcut {
-          trigger: "Menu";
-          action: "action(context-menu.popup)";
+        GestureClick {
+          button: 0;
+          exclusive: true;
+          propagation-phase: capture;
+          pressed => $from_entry_click_cb();
         }
 
-        Shortcut {
-          trigger: "<Shift>F10";
-          action: "action(context-menu.popup)";
+        ShortcutController {
+          scope: local;
+
+          Shortcut {
+            trigger: "Menu";
+            action: "action(context-menu.popup)";
+          }
+
+          Shortcut {
+            trigger: "<Shift>F10";
+            action: "action(context-menu.popup)";
+          }
         }
-      }
 
-      PopoverMenu from_context_menu {
-        menu-model: context_menu_model;
-        halign: start;
-        has-arrow: false;
-      }
+        PopoverMenu from_context_menu {
+          menu-model: context_menu_model;
+          halign: start;
+          has-arrow: false;
+        }
 
-      EventControllerKey from_event_controller {
-        propagation-phase: capture;
-        key-pressed => $key_press_cb();
+        EventControllerKey from_event_controller {
+          propagation-phase: capture;
+          key-pressed => $key_press_cb();
+        }
       }
     }
 
@@ -63,42 +67,46 @@ template $MathConverter: Box {
       search-match-mode: substring;
     }
 
-    TextView to_entry {
-      accepts-tab: false;
-      wrap-mode: char;
-      input-hints: no_emoji | no_spellcheck | inhibit_osk;
-      notify::has-focus => $to_entry_focus_cb();
+    ScrolledWindow {
+      propagate-natural-height: true;
 
-      GestureClick {
-        button: 0;
-        exclusive: true;
-        propagation-phase: capture;
-        pressed => $to_entry_click_cb();
-      }
+      TextView to_entry {
+        accepts-tab: false;
+        wrap-mode: char;
+        input-hints: no_emoji | no_spellcheck | inhibit_osk;
+        notify::has-focus => $to_entry_focus_cb();
 
-      ShortcutController {
-        scope: local;
-
-        Shortcut {
-          trigger: "Menu";
-          action: "action(context-menu.popup)";
+        GestureClick {
+          button: 0;
+          exclusive: true;
+          propagation-phase: capture;
+          pressed => $to_entry_click_cb();
         }
 
-        Shortcut {
-          trigger: "<Shift>F10";
-          action: "action(context-menu.popup)";
+        ShortcutController {
+          scope: local;
+
+          Shortcut {
+            trigger: "Menu";
+            action: "action(context-menu.popup)";
+          }
+
+          Shortcut {
+            trigger: "<Shift>F10";
+            action: "action(context-menu.popup)";
+          }
         }
-      }
 
-      PopoverMenu to_context_menu {
-        menu-model: context_menu_model;
-        halign: start;
-        has-arrow: false;
-      }
+        PopoverMenu to_context_menu {
+          menu-model: context_menu_model;
+          halign: start;
+          has-arrow: false;
+        }
 
-      EventControllerKey to_event_controller {
-        propagation-phase: capture;
-        key-pressed => $key_press_cb();
+        EventControllerKey to_event_controller {
+          propagation-phase: capture;
+          key-pressed => $key_press_cb();
+        }
       }
     }
 
