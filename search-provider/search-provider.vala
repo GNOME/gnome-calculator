@@ -412,6 +412,9 @@ public class SearchProviderApp : Application
 int main (string[] args)
 {
     Intl.setlocale (LocaleCategory.ALL, "");
+    Intl.bindtextdomain (GETTEXT_PACKAGE, LOCALE_DIR);
+    Intl.bind_textdomain_codeset (GETTEXT_PACKAGE, "UTF-8");
+    Intl.textdomain (GETTEXT_PACKAGE);
 
     return new SearchProviderApp ().run (args);
 }
