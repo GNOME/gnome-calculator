@@ -1996,7 +1996,7 @@ public Number? mp_set_from_string (string str, int default_base = 10, bool may_h
         return null;
 
     if (may_have_prefix)
-        literal_base = parse_literal_prefix (str, ref base_prefix);
+        literal_base = parse_literal_prefix (str, default_base != 16, ref base_prefix);
 
     if (number_base != 0 && literal_base != 0 && literal_base != number_base)
         return null;
@@ -2095,7 +2095,7 @@ public Number? mp_set_from_string (string str, int default_base = 10, bool may_h
     return z;
 }
 
-private int parse_literal_prefix (string str, ref int prefix_len)
+private int parse_literal_prefix (string str, bool parse_0b, ref int prefix_len)
 {
     var new_base = 0;
 
@@ -2104,7 +2104,7 @@ private int parse_literal_prefix (string str, ref int prefix_len)
 
     var prefix = str[1].tolower ();
 
-    if (prefix == 'b')
+    if (prefix == 'b' && parse_0b)
         new_base = 2;
     else if (prefix == 'o')
         new_base = 8;
