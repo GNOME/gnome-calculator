@@ -1113,28 +1113,28 @@ public class Parser
             {_("Golden Ratio"), "φ", new Number.integer (1).add (new Number.integer (5).sqrt ()).divide_integer (2)},
         }},
         {_("Electromagnetism"), {
-            {_("Light Speed"), "c₀", new Number.integer (299792458)},
+            {_("Speed of Light in Vacuum"), "c", new Number.integer (299792458)},
             {_("Elementary Charge"), "е", mp_set_from_string ("0.0000000000000000001602176634")},
-            {_("Impedance of Vacuum"), "Z₀", mp_set_from_string ("376.730313412")},
-            {_("Permeability of Vacuum"), "μ₀", mp_set_from_string ("0.00000125663706127")},
-            {_("Permittivity of Vacuum"), "ε₀", mp_set_from_string ("0.0000000000088541878188")},
+            {_("Characteristic Impedance of Vacuum"), "Z₀", mp_set_from_string ("376.730313412")},
+            {_("Vacuum Magnetic Permeability"), "μ₀", mp_set_from_string ("0.00000125663706127")},
+            {_("Vacuum Electric Permittivity"), "ε₀", mp_set_from_string ("0.0000000000088541878188")},
         }},
         {_("Atomic & Nuclear"), {
-            {_("Planck’s Constant"), "h", mp_set_from_string ("0.000000000000000000000000000000000662607015")},
+            {_("Planck Constant"), "h", mp_set_from_string ("0.000000000000000000000000000000000662607015")},
             {_("Fine-Structure Constant"), "α", mp_set_from_string ("0.0072973525643")},
             {_("Electron Mass"), "mₑ", mp_set_from_string ("0.00000000000000000000000000000091093837139")},
             {_("Proton Mass"), "mₚ", mp_set_from_string ("0.00000000000000000000000000167262192595")},
         }},
         {_("Thermodynamics"), {
             {_("Boltzmann Constant"), "k", mp_set_from_string ("0.00000000000000000000001380649")},
-            {_("Atomic Mass Unit"), "mᵤ", mp_set_from_string ("0.00000000000000000000000000166053906892")},
+            {_("Atomic Mass Constant"), "mᵤ", mp_set_from_string ("0.00000000000000000000000000166053906892")},
             {_("Molar Gas Constant"), "R", mp_set_from_string ("8.31446261815324")},
             {_("Stefan-Boltzmann Constant"), "σ", mp_set_from_string ("0.00000005670374419")},
-            {_("Avogadro’s Number"), "Nᴀ", mp_set_from_string ("602214076000000000000000")},
+            {_("Avogadro Constant"), "Nᴀ", mp_set_from_string ("602214076000000000000000")},
         }},
         {_("Gravitation"), {
-            {_("Gravitational Constant"), "G", mp_set_from_string ("0.000000000066743")},
-            {_("Earth Acceleration"), "g", mp_set_from_string ("9.80665")},
+            {_("Newtonian Constant of Gravitation"), "G", mp_set_from_string ("0.000000000066743")},
+            {_("Standard Acceleration of Gravity"), "gₙ", mp_set_from_string ("9.80665")},
         }},
     };
 
