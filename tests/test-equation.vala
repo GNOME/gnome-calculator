@@ -148,7 +148,10 @@ private class TestEquation : Equation
                                      out Unit? x_unit, out Unit? z_unit)
     {
         if (!enable_conversions)
+        {
+            x_unit = z_unit = null;
             return null;
+        }
 
         return UnitManager.get_default ().convert_by_symbol (x, x_units, z_units,
                                         out x_unit, out z_unit);

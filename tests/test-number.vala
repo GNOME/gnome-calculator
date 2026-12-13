@@ -30,7 +30,7 @@ private void test_integer ()
         var z = new Number.integer (a);
         if (z.to_integer () != a)
         {
-            fail ("Number.integer (%d).to_integer () -> %lli, expected %i".printf (a, z.to_integer (), a));
+            fail ("Number.integer (%d).to_integer () -> %s, expected %i".printf (a, z.to_integer ().to_string (), a));
             return;
         }
     }
@@ -725,7 +725,7 @@ private void test_factorial ()
             expected *= i;
         if (z.factorial ().to_integer () != expected)
         {
-            fail ("(%d).factorial () -> %lli, expected %lli".printf (a, z.factorial ().to_integer (), expected));
+            fail ("(%d).factorial () -> %s, expected %d".printf (a, z.factorial ().to_integer ().to_string (), expected));
             return;
         }
     }
@@ -743,7 +743,7 @@ private void test_add ()
             var expected = a + b;
             if (z.to_integer () != expected)
             {
-                fail ("(%d).add (%d) -> %lli, expected %d".printf (a, b, z.to_integer (), expected));
+                fail ("(%d).add (%d) -> %s, expected %d".printf (a, b, z.to_integer ().to_string (), expected));
                 return;
             }
         }
@@ -762,7 +762,7 @@ private void test_subtract ()
             var expected = a - b;
             if (z.to_integer () != expected)
             {
-                fail ("(%d).subtract (%d) -> %lli, expected %d".printf (a, b, z.to_integer (), expected));
+                fail ("(%d).subtract (%d) -> %s, expected %d".printf (a, b, z.to_integer ().to_string (), expected));
                 return;
             }
         }
@@ -781,7 +781,7 @@ private void test_multiply ()
             var expected = a * b;
             if (z.to_integer () != expected)
             {
-                fail ("(%d).multiply (%d) -> %lli, expected %d".printf (a, b, z.to_integer (), expected));
+                fail ("(%d).multiply (%d) -> %s, expected %d".printf (a, b, z.to_integer ().to_string (), expected));
                 return;
             }
         }
@@ -800,7 +800,7 @@ private void test_multiply_integer ()
             var expected = a * b;
             if (z.to_integer () != expected)
             {
-                fail ("(%d).multiply_integer (%d) -> %lli, expected %d".printf (a, b, z.to_integer (), expected));
+                fail ("(%d).multiply_integer (%d) -> %s, expected %d".printf (a, b, z.to_integer ().to_string (), expected));
                 return;
             }
         }
@@ -822,7 +822,7 @@ private void test_divide ()
             var expected = a;
             if (z.to_integer () != expected)
             {
-                fail ("(%d).divide (%d) -> %lli, expected %d".printf (a * b, b, z.to_integer (), expected));
+                fail ("(%d).divide (%d) -> %s, expected %d".printf (a * b, b, z.to_integer ().to_string (), expected));
                 return;
             }
         }
@@ -844,7 +844,7 @@ private void test_divide_integer ()
             var expected = a;
             if (z.to_integer () != expected)
             {
-                fail ("(%d).divide_integer (%d) -> %lli, expected %d".printf (a * b, b, z.to_integer (), expected));
+                fail ("(%d).divide_integer (%d) -> %s, expected %d".printf (a * b, b, z.to_integer ().to_string (), expected));
                 return;
             }
         }
@@ -863,7 +863,7 @@ private void test_modulus_divide ()
             var expected = a % b;
             if (z.to_integer () != expected)
             {
-                fail ("(%d).modulus_divide (%d) -> %lli, expected %d".printf (a, b, z.to_integer (), expected));
+                fail ("(%d).modulus_divide (%d) -> %s, expected %d".printf (a, b, z.to_integer ().to_string (), expected));
                 return;
             }
         }
@@ -914,7 +914,7 @@ private void test_and ()
             var expected = a & b;
             if (z.to_integer () != expected)
             {
-                fail ("(%d).and (%d) -> %lli, expected %d".printf (a, b, z.to_integer (), expected));
+                fail ("(%d).and (%d) -> %s, expected %d".printf (a, b, z.to_integer ().to_string (), expected));
                 return;
             }
         }
@@ -933,7 +933,7 @@ private void test_or ()
             var expected = a | b;
             if (z.to_integer () != expected)
             {
-                fail ("(%d).or (%d) -> %lli, expected %d".printf (a, b, z.to_integer (), expected));
+                fail ("(%d).or (%d) -> %s, expected %d".printf (a, b, z.to_integer ().to_string (), expected));
                 return;
             }
         }
@@ -952,7 +952,7 @@ private void test_xor ()
             var expected = a ^ b;
             if (z.to_integer () != expected)
             {
-                fail ("(%d).xor (%d) -> %lli, expected %d".printf (a, b, z.to_integer (), expected));
+                fail ("(%d).xor (%d) -> %s, expected %d".printf (a, b, z.to_integer ().to_string (), expected));
                 return;
             }
         }
@@ -969,7 +969,7 @@ private void test_not ()
         var expected = ~a & 0xFF;
         if (z.to_integer () != expected)
         {
-            fail ("(%d).not () -> %lli, expected %d".printf (a, z.to_integer (), expected));
+            fail ("(%d).not () -> %s, expected %d".printf (a, z.to_integer ().to_string (), expected));
             return;
         }
     }
@@ -987,7 +987,7 @@ private void test_shift ()
             var expected = a << b;
             if (z.to_integer () != expected)
             {
-                fail ("(%d).left_shift (%d) -> %lli, expected %d".printf (a, b, z.to_integer (), expected));
+                fail ("(%d).left_shift (%d) -> %s, expected %d".printf (a, b, z.to_integer ().to_string (), expected));
                 return;
             }
 
@@ -995,7 +995,7 @@ private void test_shift ()
             expected = a >> b;
             if (z.to_integer () != expected)
             {
-                fail ("(%d).right_shift (%d) -> %lli, expected %d".printf (a, b, z.to_integer (), expected));
+                fail ("(%d).right_shift (%d) -> %s, expected %d".printf (a, b, z.to_integer ().to_string (), expected));
                 return;
             }
 
@@ -1004,7 +1004,7 @@ private void test_shift ()
                 var expected_u = ((uint) a) >> b;
                 if (z.to_integer () != expected_u)
                 {
-                    fail ("(%d).unsigned_right_shift (%d) -> %lli, expected %u".printf (a, b, z.to_integer (), expected_u));
+                    fail ("(%d).unsigned_right_shift (%d) -> %s, expected %u".printf (a, b, z.to_integer ().to_string (), expected_u));
                     return;
                 }
             }

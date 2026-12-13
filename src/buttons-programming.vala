@@ -296,11 +296,11 @@ public class ProgrammingButtonPanel : Adw.BreakpointBin
         }
         var base_label = "\u200E";
         if (equation.number_base != 8)
-            base_label += "%s%llo₈ ".printf (sign, bits);
+            base_label += @"%s%$(uint64.FORMAT_MODIFIER)o₈ ".printf (sign, bits);
         if (equation.number_base != 10)
-            base_label += "%s%llu₁₀ ".printf (sign, bits);
+            base_label += @"%s%$(uint64.FORMAT)₁₀ ".printf (sign, bits);
         if (equation.number_base != 16)
-            base_label += "%s%llX₁₆".printf (sign, bits);
+            base_label += @"%s%$(uint64.FORMAT_MODIFIER)X₁₆".printf (sign, bits);
         equation.base_label = base_label.chomp ();
     }
 

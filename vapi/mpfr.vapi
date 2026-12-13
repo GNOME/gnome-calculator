@@ -118,6 +118,7 @@ namespace MPFR {
         public int acosh (Real op, Round rnd = Round.NEAREST);
         public int atanh (Real op, Round rnd = Round.NEAREST);
         public int abs (Real op, Round rnd = Round.NEAREST);
+        [CCode (cname="mpfr_rootn_ui")]
         public int root (Real op, ulong k, Round rnd = Round.NEAREST);
         public int rint (Real op, Round rnd = Round.NEAREST);
         public int frac (Real op, Round rnd = Round.NEAREST);

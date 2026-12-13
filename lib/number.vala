@@ -51,7 +51,7 @@ public class Number : GLib.Object
     private bool has_exact_rational = false;
     private GMP.Rational exact_rational = GMP.Rational ();
 
-    public static MPFR.Precision precision { get; set; default = 1000; }
+    public static MPFR.Precision precision = 1000;
 
     /* Stores the error msg if an error occurs during calculation. Otherwise should be null */
     public static string? error { get; set; default = null; }
@@ -312,7 +312,6 @@ public class Number : GLib.Object
             break;
         default:
             assert_not_reached ();
-            return true;
         }
 
         bool is_180n = check.is_integer ();
@@ -337,7 +336,6 @@ public class Number : GLib.Object
             return subtract (new Number.integer (100)).is_180n_degrees (unit);
         default:
             assert_not_reached ();
-            return true;
         }
     }
 

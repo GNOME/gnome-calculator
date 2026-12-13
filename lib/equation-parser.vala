@@ -1339,6 +1339,7 @@ public class Parser
     public virtual Number? convert (Number x, string x_units, string z_units,
                                     out Unit? x_unit, out Unit? z_unit)
     {
+        x_unit = z_unit = null;
         return null;
     }
 

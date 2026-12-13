@@ -340,10 +340,10 @@ public class SearchProviderApp : Application
         if (options.contains ("angle-units"))
         {
             var angle_units_str = (string) options.lookup_value ("angle-units", VariantType.STRING);
-            var enum_value = ((EnumClass)typeof (AngleUnit).class_ref ()).get_value_by_nick (angle_units_str);
+            var enum_value = ((EnumClass) typeof (AngleUnit).class_get ()).get_value_by_nick (angle_units_str);
 
             if (enum_value != null)
-                angle_units = (AngleUnit)enum_value.value;
+                angle_units = (AngleUnit) enum_value.value;
         }
         else
         {

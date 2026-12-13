@@ -352,5 +352,4 @@ private Number? evaluate_built_in_function (string name, Number[] args, Parser? 
         case "cmp":
             return x.kronecker_delta (args[1]);
     }
-    return null;
 }

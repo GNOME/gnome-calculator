@@ -985,7 +985,6 @@ public class MathEquation : GtkSource.Buffer
                 break;
             default:
                 assert_not_reached ();
-                break;
         }
         place_cursor (cursor_iter);
 
