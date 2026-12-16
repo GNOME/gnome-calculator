@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-calculator master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-calculator/issues\n"
-"POT-Creation-Date: 2026-12-04 08:33+0000\n"
-"PO-Revision-Date: 2026-12-04 21:07+0100\n"
+"POT-Creation-Date: 2026-12-14 07:55+0000\n"
+"PO-Revision-Date: 2026-12-16 22:26+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian GNOME Translation Team <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
@@ -574,7 +574,7 @@ msgstr "v"
 msgid "Function “%s” is missing arguments"
 msgstr "V funkciji »%s« manjkajo argumenti"
 
-#: lib/equation-parser.vala:855 lib/number.vala:765
+#: lib/equation-parser.vala:855 lib/number.vala:763
 msgid "The zeroth root of a number is undefined"
 msgstr "Ničti koren števila ni določen"
 
@@ -603,23 +603,25 @@ msgid "Electromagnetism"
 msgstr "Elektromagnetizem"
 
 #: lib/equation-parser.vala:1116
-msgid "Light Speed"
-msgstr "Hitrost svetlobe"
+msgid "Speed of Light in Vacuum"
+msgstr "Hitrost svetlobe v vakuumu"
 
 #: lib/equation-parser.vala:1117
 msgid "Elementary Charge"
 msgstr "Osnovni naboj"
 
 #: lib/equation-parser.vala:1118
-msgid "Impedance of Vacuum"
-msgstr "Upornost vakuuma"
+#, fuzzy
+msgid "Characteristic Impedance of Vacuum"
+msgstr "Značilna upornost vakuuma"
 
 #: lib/equation-parser.vala:1119
-msgid "Permeability of Vacuum"
-msgstr "Prepustnost vakuuma"
+msgid "Vacuum Magnetic Permeability"
+msgstr "Magnetna prepustnost vakuuma"
 
 #: lib/equation-parser.vala:1120
-msgid "Permittivity of Vacuum"
+#, fuzzy
+msgid "Vacuum Electric Permittivity"
 msgstr "Dielektrična konstanta vakuuma (permitivnost vakuuma)"
 
 #: lib/equation-parser.vala:1122
@@ -627,7 +629,7 @@ msgid "Atomic & Nuclear"
 msgstr "Atomska in jedrska fizika"
 
 #: lib/equation-parser.vala:1123
-msgid "Planck’s Constant"
+msgid "Planck Constant"
 msgstr "Planckova konstanta"
 
 #: lib/equation-parser.vala:1124
@@ -651,7 +653,9 @@ msgid "Boltzmann Constant"
 msgstr "Boltzmannova konstanta"
 
 #: lib/equation-parser.vala:1130
-msgid "Atomic Mass Unit"
+#, fuzzy
+#| msgid "Atomic Mass Unit"
+msgid "Atomic Mass Constant"
 msgstr "Enota za atomsko maso"
 
 #: lib/equation-parser.vala:1131
@@ -663,7 +667,7 @@ msgid "Stefan-Boltzmann Constant"
 msgstr "Stefan-Boltzmannova konstanta"
 
 #: lib/equation-parser.vala:1133
-msgid "Avogadro’s Number"
+msgid "Avogadro Constant"
 msgstr "Avogadrovo število"
 
 #: lib/equation-parser.vala:1135
@@ -671,11 +675,14 @@ msgid "Gravitation"
 msgstr "Gravitacija"
 
 #: lib/equation-parser.vala:1136
-msgid "Gravitational Constant"
-msgstr "Gravitacijska konstanta"
+#, fuzzy
+msgid "Newtonian Constant of Gravitation"
+msgstr "Newtonova konstanta gravitacije"
 
 #: lib/equation-parser.vala:1137
-msgid "Earth Acceleration"
+#, fuzzy
+#| msgid "Earth Acceleration"
+msgid "Standard Acceleration of Gravity"
 msgstr "Zemeljski pospešek"
 
 #: lib/financial.vala:114
@@ -939,257 +946,257 @@ msgid "No sane value to store"
 msgstr "Ni razumne vrednosti za shranjevanje"
 
 #. Error displayed to user when they an unknown variable is entered
-#: lib/math-equation.vala:1286
+#: lib/math-equation.vala:1285
 #, c-format
 msgid "Unknown variable “%s”"
 msgstr "Neznana spremenljivka »%s«"
 
 #. Error displayed to user when a currency conversion with unknown exchange rate is attempted
-#: lib/math-equation.vala:1293
+#: lib/math-equation.vala:1292
 #, c-format
 msgid "Exchange rate for “%s” is not available"
 msgstr "Menjalni tečaj za »%s« ni na voljo"
 
 #. Error displayed to user when an conversion with unknown units is attempted
-#: lib/math-equation.vala:1300
+#: lib/math-equation.vala:1299
 #, c-format
 msgid "Unknown unit “%s”"
 msgstr "Neznana enota »%s«"
 
 #. Error displayed to user when an unknown function is entered
-#: lib/math-equation.vala:1307
+#: lib/math-equation.vala:1306
 #, c-format
 msgid "Function “%s” is not defined"
 msgstr "Funkcija »%s« ni določena"
 
 #. Error displayed to user when an invalid conversion (e.g. units of different categories)
-#: lib/math-equation.vala:1314
+#: lib/math-equation.vala:1313
 msgid "Unknown conversion"
 msgstr "Neznana pretvorba"
 
 #. should always be run
-#: lib/math-equation.vala:1324
+#: lib/math-equation.vala:1323
 #, c-format
 msgid "%s"
 msgstr "%s"
 
 #. Unknown error.
 #. Error displayed to user when they enter an invalid calculation
-#: lib/math-equation.vala:1329 lib/math-equation.vala:1334
+#: lib/math-equation.vala:1328 lib/math-equation.vala:1333
 msgid "Malformed expression"
 msgstr "Napačen izraz"
 
 # G:1 K:0 O:0
-#: lib/math-equation.vala:1345
+#: lib/math-equation.vala:1344
 msgid "Calculating"
 msgstr "Preračunavanje"
 
 #. Error displayed when trying to factorize a non-integer value
-#: lib/math-equation.vala:1567
+#: lib/math-equation.vala:1566
 msgid "Need an integer to factorize"
 msgstr "Za faktorizacijo je zahtevana celoštevilčna vrednost"
 
 #. Translators: Error displayed when underflow error occured
-#: lib/number.vala:360
+#: lib/number.vala:358
 msgid "Underflow error"
 msgstr "Napaka podkoračitve"
 
 #. Translators: Error displayed when overflow error occured
-#: lib/number.vala:365
+#: lib/number.vala:363
 msgid "Overflow error"
 msgstr "Napaka prekoračitve"
 
 #. Translators: Error display when attempting to take argument of zero
-#: lib/number.vala:540
+#: lib/number.vala:538
 msgid "Argument not defined for zero"
 msgstr "Argument števila nič ni določen"
 
-#: lib/number.vala:611
+#: lib/number.vala:609
 msgid "Floor is only defined for real numbers"
 msgstr "Spodnja meja je določena samo za realna števila"
 
-#: lib/number.vala:626
+#: lib/number.vala:624
 msgid "Ceiling is only defined for real numbers"
 msgstr "Zgornja meja je določena samo za realna števila"
 
-#: lib/number.vala:641
+#: lib/number.vala:639
 msgid "Round is only defined for real numbers"
 msgstr "Zaokrožitev je določena samo za realna števila"
 
-#: lib/number.vala:677 lib/number.vala:716
+#: lib/number.vala:675 lib/number.vala:714
 msgid "Exponent is too large"
 msgstr "Potenca je prevelika"
 
 #. Translators: Error displayed when attempted to raise 0 to a negative re_exponent
-#: lib/number.vala:685 lib/number.vala:724
+#: lib/number.vala:683 lib/number.vala:722
 msgid "The power of zero is undefined for a negative exponent"
 msgstr "Potenciranje vrednosti nič ni določeno za negativne potence"
 
 #. Translators: Error displayed when attempted to raise 0 to power of zero
-#: lib/number.vala:693 lib/number.vala:732
+#: lib/number.vala:691 lib/number.vala:730
 msgid "Zero raised to zero is undefined"
 msgstr "Vrednost števila nič na potenco nič ni določena"
 
-#: lib/number.vala:748
+#: lib/number.vala:746
 msgid "Root is too large"
 msgstr "Koren je prevelik"
 
 #. Translators: Error displayed when attempting to take logarithm of zero
-#: lib/number.vala:795 lib/number.vala:826
+#: lib/number.vala:793 lib/number.vala:824
 msgid "Logarithm of zero is undefined"
 msgstr "Logaritem vrednosti nič ni določen"
 
-#: lib/number.vala:831
+#: lib/number.vala:829
 msgid "Logarithm with base 0 or 1 is undefined"
 msgstr "Logaritem z osnov 0 ali 1 ni določen"
 
 #. TODO: Support factorial of complex numbers
-#: lib/number.vala:852
+#: lib/number.vala:850
 msgid "Factorial of complex numbers is not supported"
 msgstr "Fakultete kompleksnih števil niso podprte"
 
 #. Translators: Error displayed when attempted take the factorial of a negative integer
-#: lib/number.vala:859
+#: lib/number.vala:857
 msgid "Factorial is undefined for negative integers"
 msgstr "Fakulteta je nedoločena za negativna cela števila"
 
-#: lib/number.vala:863
+#: lib/number.vala:861
 msgid "Factorial is too large"
 msgstr "Faktorela je prevelika"
 
 #. Translators: Error displayed attempted to divide by zero
-#: lib/number.vala:934
+#: lib/number.vala:932
 msgid "Division by zero is undefined"
 msgstr "Deljenje z nič ni določeno"
 
 #. Translators: Error displayed when attempting to do a modulus division on complex numbers
-#: lib/number.vala:959
+#: lib/number.vala:957
 msgid "Modulus division is only defined for real numbers"
 msgstr "Deljenje z ostankom pri deljenju je določen le za realna števila"
 
-#: lib/number.vala:983
+#: lib/number.vala:981
 msgid "Modular exponent is too large"
 msgstr "Modularni eksponent je prevelik"
 
 #. Translators: Error displayed when tangent value is undefined
-#: lib/number.vala:1052
+#: lib/number.vala:1050
 msgid "Tangent is undefined for angles that are multiples of π (180°) from π∕2 (90°)"
 msgstr "Tangenta ni določena za kote, ki so večkratniki n (180°) od π∕2 (90°) naprej"
 
 #. Translators: Error displayed when inverse sine value is undefined
-#: lib/number.vala:1071
+#: lib/number.vala:1069
 msgid "Inverse sine is undefined for values outside [-1, 1]"
 msgstr "Inverzni sinus ni določen za vrednosti izven območja [-1, 1]"
 
 #. Translators: Error displayed when inverse cosine value is undefined
-#: lib/number.vala:1088
+#: lib/number.vala:1086
 msgid "Inverse cosine is undefined for values outside [-1, 1]"
 msgstr "Inverzni kosinus ni določen za vrednosti izven območja [-1, 1]"
 
 #. Translators: Error displayed when trying to calculate undefined atan(i) or atan (-i)
-#: lib/number.vala:1106
+#: lib/number.vala:1104
 msgid "Inverse tangent is undefined for values i and -i"
 msgstr "Inverzni tangens ni določen za vrednosti i in -i"
 
 #. Translators: Error displayed when inverse hyperbolic cosine value is undefined
-#: lib/number.vala:1157
+#: lib/number.vala:1155
 msgid "Inverse hyperbolic cosine is undefined for values less than one"
 msgstr "Inverzni hiperbolični kosinus ni določen za vrednosti, manjše od ena"
 
 #. Translators: Error displayed when inverse hyperbolic tangent value is undefined
-#: lib/number.vala:1173
+#: lib/number.vala:1171
 msgid "Inverse hyperbolic tangent is undefined for values outside [-1, 1]"
 msgstr "Inverzna hiperbolična tangenta ni določena za vrednosti izven območja [-1, 1]"
 
 #. Translators: Error displayed when bitwise AND attempted on non-integer values
-#: lib/number.vala:1191
+#: lib/number.vala:1189
 msgid "Bitwise AND is only defined for non-negative integers"
 msgstr "Bitni logični AND (IN) je določen le za ne negativna cela števila"
 
 #. Translators: Error displayed when bitwise NAND attempted on non-integer values
-#: lib/number.vala:1207
+#: lib/number.vala:1205
 msgid "Bitwise NAND is only defined for non-negative integers"
 msgstr "Bitni logični NAND je določen le za ne negativna cela števila"
 
 #. Translators: Error displayed when bitwise OR attempted on non-integer values
-#: lib/number.vala:1223
+#: lib/number.vala:1221
 msgid "Bitwise OR is only defined for non-negative integers"
 msgstr "Bitni logični OR (ALI) je določen le za ne negativna cela števila"
 
 #. Translators: Error displayed when bitwise NOR attempted on non-integer values
-#: lib/number.vala:1239
+#: lib/number.vala:1237
 msgid "Bitwise NOR is only defined for non-negative integers"
 msgstr "Bitni logični NOR (NITI) je določen le za ne negativna cela števila"
 
 #. Translators: Error displayed when bitwise XOR attempted on non-integer values
-#: lib/number.vala:1255
+#: lib/number.vala:1253
 msgid "Bitwise XOR is only defined for non-negative integers"
 msgstr "Bitni logični XOR je določen le za ne negativna cela števila"
 
 #. Translators: Error displayed when bitwise XNOR attempted on non-integer values
-#: lib/number.vala:1271
+#: lib/number.vala:1269
 msgid "Bitwise XNOR is only defined for non-negative integers"
 msgstr "Bitni logični XOR je določen le za ne negativna cela števila"
 
 #. Translators: Error displayed when bitwise NOT attempted on non-integer values
-#: lib/number.vala:1287
+#: lib/number.vala:1285
 msgid "Bitwise NOT is only defined for non-negative integers"
 msgstr "Bitni logični NOT (NE) je določen le za ne negativna cela števila"
 
 #. Translators: Error displayed when bit shift attempted on non-integer values
-#: lib/number.vala:1349
+#: lib/number.vala:1347
 msgid "Shift is only possible on integers"
 msgstr "Zamik je mogoč le pri celoštevilčnih vrednostih"
 
-#: lib/number.vala:1354 lib/number.vala:1382 lib/number.vala:1886
+#: lib/number.vala:1352 lib/number.vala:1380 lib/number.vala:1884
 msgid "Overflow. Try a bigger word size"
 msgstr "Prekoračitev. Poskusite z večjo besedo"
 
-#: lib/number.vala:1365
+#: lib/number.vala:1363
 msgid "Two’s complement is only defined for non-negative integers"
 msgstr "Dvojiški komplement je določen le za ne negativna cela števila"
 
-#: lib/number.vala:1377
+#: lib/number.vala:1375
 msgid "Swap endianness is only possible on integers"
 msgstr "Zamenjava pravila tankega/debelega konca je možna samo pri celih številih"
 
-#: lib/number.vala:1408
+#: lib/number.vala:1406
 msgid "Combination is only defined for non-negative integers"
 msgstr "Kombinacja je določena le za ne-negativna cela števila"
 
-#: lib/number.vala:1413
+#: lib/number.vala:1411
 msgid "Combination is undefined if n is less than r"
 msgstr "Kombinacija ni opredeljena, če je n manjši od r"
 
-#: lib/number.vala:1437
+#: lib/number.vala:1435
 msgid "Permutation is only defined for non-negative integers"
 msgstr "Permutacija je določena le za ne-negativna cela števila"
 
-#: lib/number.vala:1442
+#: lib/number.vala:1440
 msgid "Permutation is undefined if n is less than r"
 msgstr "Permutacija ni določena, če je n manjši od r"
 
-#: lib/number.vala:1449 lib/number.vala:1450
+#: lib/number.vala:1447 lib/number.vala:1448
 msgid "Permutation is too large"
 msgstr "Permutacija je prevelika"
 
-#: lib/number.vala:1475
+#: lib/number.vala:1473
 msgid "Greatest common divisor is only defined for integers"
 msgstr "Največji skupni delitelj je določen le za cela števila"
 
-#: lib/number.vala:1498
+#: lib/number.vala:1496
 msgid "Least common multiple is only defined for integers"
 msgstr "Najmanjši skupni večkratnik določen le za cela števila"
 
-#: lib/number.vala:1563
+#: lib/number.vala:1561
 msgid "Median is only defined for real numbers"
 msgstr "Mediana je določena le za realna števila"
 
-#: lib/number.vala:1583
+#: lib/number.vala:1581
 msgid "Minimum value is only defined for real numbers"
 msgstr "Najmanjša vrednost je določena le za realna števila"
 
-#: lib/number.vala:1600
+#: lib/number.vala:1598
 msgid "Maximum value is only defined for real numbers"
 msgstr "Največja vrednost je določena le za realna števila"
 
