@@ -60,6 +60,7 @@ public class UnitManager : Object
         length_category.add_unit (new Unit ("inch", _("Inches"), "0.0254x", "x/0.0254", dpgettext2 (null, "unit-symbols", "inch,inches,in")));
         length_category.add_unit (new Unit ("centimeter", _("Centimeters"), "x/100", "100x", dpgettext2 (null, "unit-symbols", "centimeter,centimeters,cm,cms")));
         length_category.add_unit (new Unit ("millimeter", _("Millimeters"), "x/1000", "1000x", dpgettext2 (null, "unit-symbols", "millimeter,millimeters,mm")));
+        length_category.add_unit (new Unit ("mil", _("Mils"), "0.0000254x", "x/0.0000254", dpgettext2 (null, "unit-symbols", "mil,mils")));
         length_category.add_unit (new Unit ("micrometer", _("Micrometers"), "x/1000000", "1000000x", dpgettext2 (null, "unit-symbols", "micrometer,micrometers,um")));
         length_category.add_unit (new Unit ("nanometer", _("Nanometers"), "x/1000000000", "1000000000x", dpgettext2 (null, "unit-symbols", "nanometer,nanometers,nm")));
         length_category.add_unit (new Unit ("point", _("Desktop Publishing Points"), "0.000352777778x", "x/0.000352777778", dpgettext2 (null, "unit-symbols", "point,pt,points,pts")));
