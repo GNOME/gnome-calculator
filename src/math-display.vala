@@ -246,6 +246,14 @@ public class MathDisplay : Gtk.Box
             equation.insert_numeric_point ();
             return true;
         }
+        if (keyval == Gdk.Key.comma)
+        {
+            if (equation.serializer.get_radix () == ',')
+                equation.insert_numeric_point ();
+            else
+                equation.insert (";");
+            return true;
+        }
 
         /* Substitute */
         if (state == 0)
