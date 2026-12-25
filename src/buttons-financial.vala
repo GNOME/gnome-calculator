@@ -56,6 +56,7 @@ public class FinancialButtonPanel : Adw.BreakpointBin
 
     private SimpleActionGroup action_group = new SimpleActionGroup ();
     private const ActionEntry[] action_entries = {
+        {"insert-zeros",        on_insert_zeros,       "i"},
         {"launch-finc-dialog",  on_launch_finc_dialog, "s"},
         {"currency-conversion", on_currency_conversion    },
     };
@@ -127,6 +128,13 @@ public class FinancialButtonPanel : Adw.BreakpointBin
             focus_controller.leave.connect (finc_leave_focus_cb);
             entry.add_controller (focus_controller);
         }
+    }
+
+    private void on_insert_zeros (SimpleAction action, Variant? param)
+    {
+        var n = param.get_int32 ();
+        for (var i = 0; i < n; i++)
+            equation.insert_digit (0);
     }
 
     private void on_launch_finc_dialog (SimpleAction action, Variant? param)

@@ -86,15 +86,14 @@ template $FinancialButtonPanel: Adw.BreakpointBin {
         }
       }
 
-      ToggleButton calc_superscript_button {
-        label: "↑n";
+      ToggleButton calc_00_button {
+        label: "00";
         focus-on-click: false;
-        tooltip-text: _("Superscript Mode [Ctrl]");
-        action-name: "cal.set-number-mode";
-        action-target: "'superscript'";
+        action-name: "cal.insert-zeros";
+        action-target: "2";
 
         styles [
-          "function-button",
+          "number-button",
         ]
 
         layout {
@@ -103,15 +102,14 @@ template $FinancialButtonPanel: Adw.BreakpointBin {
         }
       }
 
-      ToggleButton calc_subscript_button {
-        label: "↓n";
+      ToggleButton calc_000_button {
+        label: "000";
         focus-on-click: false;
-        tooltip-text: _("Subscript Mode [Alt]");
-        action-name: "cal.set-number-mode";
-        action-target: "'subscript'";
+        action-name: "cal.insert-zeros";
+        action-target: "3";
 
         styles [
-          "function-button",
+          "number-button",
         ]
 
         layout {
