@@ -42,6 +42,8 @@ public class MathPreferencesDialog : Adw.PreferencesDialog
     [GtkChild]
     private unowned Adw.SwitchRow row_thousands_separators;
     [GtkChild]
+    private unowned Adw.SwitchRow row_persist_history;
+    [GtkChild]
     private unowned Adw.NavigationPage page_favorite_currencies;
     [GtkChild]
     private unowned Adw.PreferencesGroup group_favorite_currencies;
@@ -101,6 +103,7 @@ public class MathPreferencesDialog : Adw.PreferencesDialog
         settings.bind ("accuracy", row_decimals, "value", SettingsBindFlags.DEFAULT);
         settings.bind ("show-zeroes", row_trailing_zeroes, "active", SettingsBindFlags.DEFAULT);
         settings.bind ("show-thousands", row_thousands_separators, "active", SettingsBindFlags.DEFAULT);
+        settings.bind ("persist-history", row_persist_history, "active", SettingsBindFlags.DEFAULT);
 
         row_angle_units.notify["selected"].connect (row_angle_units_changed_cb);
         row_word_size.notify["selected"].connect (row_word_size_changed_cb);

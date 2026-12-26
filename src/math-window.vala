@@ -374,6 +374,13 @@ public class MathWindow : Adw.ApplicationWindow
     private void save_history_tape ()
     {
         var settings = new Settings ("org.gnome.calculator");
+
+        if (!settings.get_value ("persist-history").get_boolean ()) {
+            // Clear the history tape in case this session set persist-history
+            clear_history_tape ();
+            return;
+        }
+
         var builder = new VariantBuilder (new VariantType ("a(ss)"));
 
         int i = 0;
