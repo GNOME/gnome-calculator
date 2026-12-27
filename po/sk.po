@@ -14,8 +14,8 @@ msgstr ""
 "Project-Id-Version: gcalctool master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-calculator/"
 "issues\n"
-"POT-Creation-Date: 2026-03-29 16:41+0000\n"
-"PO-Revision-Date: 2026-04-01 14:00+0200\n"
+"POT-Creation-Date: 2026-10-10 17:44+0000\n"
+"PO-Revision-Date: 2026-12-27 04:34+0100\n"
 "Last-Translator: Jose Riha <jose1711@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -27,7 +27,7 @@ msgstr ""
 
 #: data/org.gnome.Calculator.desktop.in:2
 #: data/org.gnome.Calculator.metainfo.xml.in:7 src/gnome-calculator.vala:76
-#: src/gnome-calculator.vala:284 src/ui/math-window.blp:118
+#: src/gnome-calculator.vala:306 src/ui/math-window.blp:118
 msgid "Calculator"
 msgstr "Kalkulačka"
 
@@ -72,8 +72,8 @@ msgid ""
 "rate, present and future value, double declining and straight line "
 "depreciation, and many others."
 msgstr ""
-"Finančný režim podporuje viacero výpočtov, vrátane výpočtu úroku za časové obdobie, "
-"súčasnej a budúcej hodnoty, dvojitú odpisovú metódu a mnoho ďalších."
+"Finančný režim podporuje viacero výpočtov, vrátane výpočtu úroku za časové "
+"obdobie, súčasnej a budúcej hodnoty, dvojitú odpisovú metódu a mnoho ďalších."
 
 #: data/org.gnome.Calculator.metainfo.xml.in:27
 msgid ""
@@ -90,8 +90,8 @@ msgid ""
 "Conversion mode supports conversions between common units, currencies and "
 "number bases."
 msgstr ""
-"Režim prevodu podporuje prevody medzi bežnými jednotkami, menami a "
-"číselnými sústavami."
+"Režim prevodu podporuje prevody medzi bežnými jednotkami, menami a číselnými "
+"sústavami."
 
 #: data/org.gnome.Calculator.metainfo.xml.in:43
 msgid "Basic Mode"
@@ -118,47 +118,58 @@ msgid "Conversion Mode"
 msgstr "Režim prevodu"
 
 #. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Calculator.metainfo.xml.in:84 src/gnome-calculator.vala:286
+#: data/org.gnome.Calculator.metainfo.xml.in:84
+#: data/org.gnome.Calculator.metainfo.xml.in:86 src/gnome-calculator.vala:308
 msgid "The GNOME Project"
 msgstr "Projekt GNOME"
 
-#: data/org.gnome.calculator.gschema.xml:31
+#: data/org.gnome.calculator.gschema.xml:32
+msgid "Persistent history tape"
+msgstr "Trvalá história"
+
+#: data/org.gnome.calculator.gschema.xml:33
+msgid ""
+"History entries saved across sessions as (equation, answer) pairs. Written "
+"on window close. Cleared when the user clears history."
+msgstr "Položky histórie uložené medzi reláciami ako dvojice (rovnica, odpoveď). Zapisujú sa pri zatvorení okna. Vymažú sa, keď používateľ vymaže históriu."
+
+#: data/org.gnome.calculator.gschema.xml:41
 msgid "Accuracy value"
 msgstr "Hodnota presnosti"
 
-#: data/org.gnome.calculator.gschema.xml:32
+#: data/org.gnome.calculator.gschema.xml:42
 msgid "The number of digits displayed after the numeric point"
 msgstr "Počet číslic zobrazených za desatinnou čiarkou"
 
-#: data/org.gnome.calculator.gschema.xml:37
+#: data/org.gnome.calculator.gschema.xml:47
 msgid "Word size"
 msgstr "Veľkosť slova"
 
-#: data/org.gnome.calculator.gschema.xml:38
+#: data/org.gnome.calculator.gschema.xml:48
 msgid "The size of the words used in bitwise operations"
 msgstr "Veľkosť slov použitých pri bitových operáciách"
 
-#: data/org.gnome.calculator.gschema.xml:43
+#: data/org.gnome.calculator.gschema.xml:53
 msgid "Numeric base"
 msgstr "Číselná sústava"
 
-#: data/org.gnome.calculator.gschema.xml:44
+#: data/org.gnome.calculator.gschema.xml:54
 msgid "The numeric base"
 msgstr "Číselná sústava"
 
-#: data/org.gnome.calculator.gschema.xml:48
+#: data/org.gnome.calculator.gschema.xml:58
 msgid "Group digits"
 msgstr "Zoskupovanie číslic"
 
-#: data/org.gnome.calculator.gschema.xml:49
+#: data/org.gnome.calculator.gschema.xml:59
 msgid "Indicates whether digits are grouped in large numbers."
 msgstr "Udáva, či majú byť číslice vo veľkých číslach zoskupené."
 
-#: data/org.gnome.calculator.gschema.xml:53
+#: data/org.gnome.calculator.gschema.xml:63
 msgid "Show trailing zeroes"
 msgstr "Zobraziť koncové nuly"
 
-#: data/org.gnome.calculator.gschema.xml:54
+#: data/org.gnome.calculator.gschema.xml:64
 msgid ""
 "Indicates whether any trailing zeroes after the numeric point should be "
 "shown in the display value."
@@ -166,27 +177,27 @@ msgstr ""
 "Udáva, či sa v zobrazenej hodnote majú vypisovať koncové nuly za desatinnou "
 "čiarkou"
 
-#: data/org.gnome.calculator.gschema.xml:58
+#: data/org.gnome.calculator.gschema.xml:68
 msgid "Number format"
 msgstr "Formát čísla"
 
-#: data/org.gnome.calculator.gschema.xml:59
+#: data/org.gnome.calculator.gschema.xml:69
 msgid "The format to display numbers in"
 msgstr "Formát zobrazenia čísiel"
 
-#: data/org.gnome.calculator.gschema.xml:63
+#: data/org.gnome.calculator.gschema.xml:73
 msgid "Angle units"
 msgstr "Uhlové jednotky"
 
-#: data/org.gnome.calculator.gschema.xml:64
+#: data/org.gnome.calculator.gschema.xml:74
 msgid "The angle units to use"
 msgstr "Jednotky uhla, ktoré sa použijú"
 
-#: data/org.gnome.calculator.gschema.xml:68
+#: data/org.gnome.calculator.gschema.xml:78
 msgid "Currency update interval"
 msgstr "Interval aktualizácie mien"
 
-#: data/org.gnome.calculator.gschema.xml:69
+#: data/org.gnome.calculator.gschema.xml:79
 msgid ""
 "How often the currency exchange rates should be updated. A value of 0 means "
 "the currency exchange rates won't be fetched from the network at all."
@@ -194,96 +205,96 @@ msgstr ""
 "Ako často sa majú aktualizovať kurzy mien. Hodnota 0 znamená, že kurzy mien "
 "sa nebudú vôbec prijímať zo siete."
 
-#: data/org.gnome.calculator.gschema.xml:73
+#: data/org.gnome.calculator.gschema.xml:83
 msgid "Currency display"
 msgstr "Zobrazenie meny"
 
-#: data/org.gnome.calculator.gschema.xml:74
+#: data/org.gnome.calculator.gschema.xml:84
 msgid ""
 "Indicates whether to show currency code, currency name or both of them in "
 "the converter."
 msgstr ""
 "Určuje, či sa má v prevodníku zobrazovať kód meny, názov meny alebo oboje."
 
-#: data/org.gnome.calculator.gschema.xml:78
+#: data/org.gnome.calculator.gschema.xml:88
 msgid "Enabled completions"
 msgstr "Povolené dopĺňanie"
 
-#: data/org.gnome.calculator.gschema.xml:79
+#: data/org.gnome.calculator.gschema.xml:89
 msgid ""
 "The types of completion proposals to be shown in the auto-completion list."
 msgstr ""
 "Typy návrhov dopĺňania, ktoré sa zobrazia v zozname automatického dopĺňania."
 
-#: data/org.gnome.calculator.gschema.xml:83
+#: data/org.gnome.calculator.gschema.xml:93
 msgid "Favorite currencies"
 msgstr "Obľúbené meny"
 
-#: data/org.gnome.calculator.gschema.xml:84
+#: data/org.gnome.calculator.gschema.xml:94
 msgid "The favorite currencies to be shown at the top of the currency list."
 msgstr "Obľúbené meny, ktoré sa zobrazia na vrchu zoznamu mien."
 
-#: data/org.gnome.calculator.gschema.xml:88
+#: data/org.gnome.calculator.gschema.xml:98
 msgid "Button mode"
 msgstr "Režim tlačidla"
 
-#: data/org.gnome.calculator.gschema.xml:89
+#: data/org.gnome.calculator.gschema.xml:99
 msgid "The button mode"
 msgstr "Režim tlačidla"
 
-#: data/org.gnome.calculator.gschema.xml:93
+#: data/org.gnome.calculator.gschema.xml:103
 msgid "Unit category"
 msgstr "Kategória jednotiek"
 
-#: data/org.gnome.calculator.gschema.xml:94
+#: data/org.gnome.calculator.gschema.xml:104
 msgid "Currently selected unit category in the converter"
 msgstr "Aktuálne vybraná kategória jednotiek v prevodníku"
 
-#: data/org.gnome.calculator.gschema.xml:98
+#: data/org.gnome.calculator.gschema.xml:108
 msgid "Source units"
 msgstr "Zdrojové jednotky"
 
-#: data/org.gnome.calculator.gschema.xml:99
+#: data/org.gnome.calculator.gschema.xml:109
 msgid "Currently selected source units in the converter"
 msgstr "Aktuálne vybrané zdrojové jednotky v prevodníku"
 
-#: data/org.gnome.calculator.gschema.xml:103
+#: data/org.gnome.calculator.gschema.xml:113
 msgid "Target units"
 msgstr "Cieľové jednotky"
 
-#: data/org.gnome.calculator.gschema.xml:104
+#: data/org.gnome.calculator.gschema.xml:114
 msgid "Currently selected target units in the converter"
 msgstr "Aktuálne vybrané cieľové jednotky v prevodníku"
 
-#: data/org.gnome.calculator.gschema.xml:108
+#: data/org.gnome.calculator.gschema.xml:118
 msgid "Internal precision"
 msgstr "Vnútorná presnosť"
 
-#: data/org.gnome.calculator.gschema.xml:109
+#: data/org.gnome.calculator.gschema.xml:119
 msgid "The internal precision used with the MPFR library"
 msgstr "Vnútorná presnosť použitá pre knižnicu MPFR"
 
-#: data/org.gnome.calculator.gschema.xml:113
+#: data/org.gnome.calculator.gschema.xml:123
 msgid "Window position"
 msgstr "Pozícia okna"
 
-#: data/org.gnome.calculator.gschema.xml:114
+#: data/org.gnome.calculator.gschema.xml:124
 msgid "Window position (x and y) of the last closed window."
 msgstr "Pozícia okna (osi x a y) naposledy zatvoreného okna."
 
-#: data/org.gnome.calculator.gschema.xml:118
+#: data/org.gnome.calculator.gschema.xml:128
 msgid "Window maximized"
 msgstr "Maximalizované okno"
 
-#: data/org.gnome.calculator.gschema.xml:119
+#: data/org.gnome.calculator.gschema.xml:129
 msgid "Whether the last closed window was maximized."
 msgstr "Či bolo naposledy zatvorené okno maximalizované."
 
-#: data/org.gnome.calculator.gschema.xml:123
+#: data/org.gnome.calculator.gschema.xml:133
 msgid "Window size"
 msgstr "Veľkosť okna"
 
-#: data/org.gnome.calculator.gschema.xml:124
+#: data/org.gnome.calculator.gschema.xml:134
 msgid "Window size (width and height) of the last closed window."
 msgstr "Veľkosť okna (šírka a výska) naposledy zatvoreného okna."
 
@@ -292,12 +303,12 @@ msgid "UAE Dirham"
 msgstr "Dirham SAE"
 
 #: lib/currency.vala:83
-msgid "Argentine Peso"
-msgstr "Argentínske peso"
-
-#: lib/currency.vala:84
 msgid "Armenian Dram"
 msgstr "Arménsky dram"
+
+#: lib/currency.vala:84
+msgid "Argentine Peso"
+msgstr "Argentínske peso"
 
 #: lib/currency.vala:85
 msgid "Australian Dollar"
@@ -308,251 +319,243 @@ msgid "Bangladeshi Taka"
 msgstr "Bangladéšska taka"
 
 #: lib/currency.vala:87
-msgid "Bulgarian Lev"
-msgstr "Bulharský lev"
-
-#: lib/currency.vala:88
 msgid "Bahraini Dinar"
 msgstr "Bahrajnský dinár"
 
-#: lib/currency.vala:89
+#: lib/currency.vala:88
 msgid "Brunei Dollar"
 msgstr "Brunejský dolár"
 
-#: lib/currency.vala:90
+#: lib/currency.vala:89
 msgid "Brazilian Real"
 msgstr "Brazílsky real"
 
-#: lib/currency.vala:91
+#: lib/currency.vala:90
 msgid "Botswana Pula"
 msgstr "Botswanská pula"
 
-#: lib/currency.vala:92
+#: lib/currency.vala:91
 msgid "Canadian Dollar"
 msgstr "Kanadský dolár"
 
-#: lib/currency.vala:93
-msgid "CFA Franc"
-msgstr "Frank CFA"
-
-#: lib/currency.vala:94
+#: lib/currency.vala:92
 msgid "Swiss Franc"
 msgstr "Švajčiarsky frank"
 
-#: lib/currency.vala:95
+#: lib/currency.vala:93
 msgid "Chilean Peso"
 msgstr "Čilské peso"
 
-#: lib/currency.vala:96
+#: lib/currency.vala:94
 msgid "Chinese Yuan"
 msgstr "Čínsky jüan"
 
-#: lib/currency.vala:97
+#: lib/currency.vala:95
 msgid "Colombian Peso"
 msgstr "Kolumbijské peso"
 
-#: lib/currency.vala:98
+#: lib/currency.vala:96
 msgid "Czech Koruna"
 msgstr "Česká koruna"
 
-#: lib/currency.vala:99
+#: lib/currency.vala:97
 msgid "Danish Krone"
 msgstr "Dánska koruna"
 
-#: lib/currency.vala:100
+#: lib/currency.vala:98
 msgid "Algerian Dinar"
 msgstr "Alžírsky dinár"
 
-#: lib/currency.vala:101
-msgid "Estonian Kroon"
-msgstr "Estónska koruna"
-
-#: lib/currency.vala:102
+#: lib/currency.vala:99
 msgid "Egyptian Pound"
 msgstr "Egyptská libra"
 
-#: lib/currency.vala:103
+#: lib/currency.vala:100
 msgid "Euro"
 msgstr "Euro"
 
-#: lib/currency.vala:104
+#: lib/currency.vala:101
 msgid "British Pound Sterling"
 msgstr "Britská libra"
 
-#: lib/currency.vala:105
+#: lib/currency.vala:102
 msgid "Hong Kong Dollar"
 msgstr "Hongkongský dolár"
 
-#: lib/currency.vala:106
-msgid "Croatian Kuna"
-msgstr "Chorvátska kuna"
-
-#: lib/currency.vala:107
+#: lib/currency.vala:103
 msgid "Hungarian Forint"
 msgstr "Maďarský forint"
 
-#: lib/currency.vala:108
+#: lib/currency.vala:104
 msgid "Indonesian Rupiah"
 msgstr "Indonézska rupia"
 
-#: lib/currency.vala:109
+#: lib/currency.vala:105
 msgid "Israeli New Shekel"
 msgstr "Izraelský nový šekel"
 
-#: lib/currency.vala:110
+#: lib/currency.vala:106
 msgid "Indian Rupee"
 msgstr "Indická rupia"
 
-#: lib/currency.vala:111
+#: lib/currency.vala:107
 msgid "Iranian Rial"
 msgstr "Iránsky real"
 
-#: lib/currency.vala:112
+#: lib/currency.vala:108
 msgid "Icelandic Krona"
 msgstr "Islandská koruna"
 
-#: lib/currency.vala:113
+#: lib/currency.vala:109
 msgid "Japanese Yen"
 msgstr "Japonský jen"
 
-#: lib/currency.vala:114
+#: lib/currency.vala:110
 msgid "Jamaican Dollar"
 msgstr "Jamajský dolár"
 
-#: lib/currency.vala:115
+#: lib/currency.vala:111
 msgid "South Korean Won"
 msgstr "Juhokórejský won"
 
-#: lib/currency.vala:116
+#: lib/currency.vala:112
 msgid "Kuwaiti Dinar"
 msgstr "Kuvajtský dinár"
 
-#: lib/currency.vala:117
+#: lib/currency.vala:113
 msgid "Kazakhstani Tenge"
 msgstr "Kazachstanské tenge"
 
-#: lib/currency.vala:118
+#: lib/currency.vala:114
 msgid "Sri Lankan Rupee"
 msgstr "Srílanská rupia"
 
-#: lib/currency.vala:119
+#: lib/currency.vala:115
 msgid "Libyan Dinar"
 msgstr "Líbyjský dinár"
 
-#: lib/currency.vala:120
+#: lib/currency.vala:116
 msgid "Mauritian Rupee"
 msgstr "Mauritánska rupia"
 
-#: lib/currency.vala:121
+#: lib/currency.vala:117
 msgid "Mexican Peso"
 msgstr "Mexické peso"
 
-#: lib/currency.vala:122
+#: lib/currency.vala:118
 msgid "Malaysian Ringgit"
 msgstr "Malajský ringgit"
 
-#: lib/currency.vala:123
+#: lib/currency.vala:119
 msgid "Nigerian Naira"
 msgstr "Nigerijská naira"
 
-#: lib/currency.vala:124
+#: lib/currency.vala:120
 msgid "Norwegian Krone"
 msgstr "Nórska koruna"
 
-#: lib/currency.vala:125
+#: lib/currency.vala:121
 msgid "Nepalese Rupee"
 msgstr "Nepálska rupia"
 
-#: lib/currency.vala:126
+#: lib/currency.vala:122
 msgid "New Zealand Dollar"
 msgstr "Novozélandský dolár"
 
-#: lib/currency.vala:127
+#: lib/currency.vala:123
 msgid "Omani Rial"
 msgstr "Ománsky rial"
 
-#: lib/currency.vala:128
+#: lib/currency.vala:124
 msgid "Peruvian Nuevo Sol"
 msgstr "Peruánsky nový sol"
 
-#: lib/currency.vala:129
+#: lib/currency.vala:125
 msgid "Philippine Peso"
 msgstr "Filipínske peso"
 
-#: lib/currency.vala:130
+#: lib/currency.vala:126
 msgid "Pakistani Rupee"
 msgstr "Pakistanská rupia"
 
-#: lib/currency.vala:131
+#: lib/currency.vala:127
 msgid "Polish Złoty"
 msgstr "Poľský złoty"
 
-#: lib/currency.vala:132
+#: lib/currency.vala:128
 msgid "Qatari Riyal"
 msgstr "Katarský rial"
 
-#: lib/currency.vala:133
+#: lib/currency.vala:129
 msgid "New Romanian Leu"
 msgstr "Nové rumunské leu"
 
-#: lib/currency.vala:134
+#: lib/currency.vala:130
 msgid "Russian Ruble"
 msgstr "Ruský rubeľ"
 
-#: lib/currency.vala:135
-msgid "Saudi Riyal"
-msgstr "Saudský rial"
-
-#: lib/currency.vala:136
+#: lib/currency.vala:131
 msgid "Serbian Dinar"
 msgstr "Srbský dinár"
 
-#: lib/currency.vala:137
+#: lib/currency.vala:132
+msgid "Saudi Riyal"
+msgstr "Saudský rial"
+
+#: lib/currency.vala:133
 msgid "Swedish Krona"
 msgstr "Švédska koruna"
 
-#: lib/currency.vala:138
+#: lib/currency.vala:134
 msgid "Singapore Dollar"
 msgstr "Singapurský dolár"
 
-#: lib/currency.vala:139
+#: lib/currency.vala:135
 msgid "Thai Baht"
 msgstr "Thajský baht"
 
-#: lib/currency.vala:140
+#: lib/currency.vala:136
 msgid "Tunisian Dinar"
 msgstr "Tuniský dinár"
 
-#: lib/currency.vala:141
+#: lib/currency.vala:137
 msgid "Turkish Lira"
 msgstr "Turecká líra"
 
 # TaT = Trinidad a Tobago
-#: lib/currency.vala:142
+#: lib/currency.vala:138
 msgid "T&T Dollar"
 msgstr "Dolár Trinidadu a Tobaga"
 
-#: lib/currency.vala:143
+#: lib/currency.vala:139
 msgid "New Taiwan Dollar"
 msgstr "Nový Taiwanský dolár"
 
-#: lib/currency.vala:144
+#: lib/currency.vala:140
 msgid "Ukrainian Hryvnia"
 msgstr "Ukrajinská hrivna"
 
-#: lib/currency.vala:145
+#: lib/currency.vala:141
 msgid "US Dollar"
 msgstr "Americký dolár"
 
-#: lib/currency.vala:146
+#: lib/currency.vala:142
 msgid "Uruguayan Peso"
 msgstr "Uruguajské peso"
 
-#: lib/currency.vala:147
+#: lib/currency.vala:143
 msgid "Vietnamese Dong"
 msgstr "Vietnamský dong"
 
-#: lib/currency.vala:148
+#: lib/currency.vala:144
+msgid "Central African CFA Franc"
+msgstr "Stredoafrický frank CFA"
+
+#: lib/currency.vala:145
+msgid "West African CFA Franc"
+msgstr "Západoafrický frank CFA"
+
+#: lib/currency.vala:146
 msgid "South African Rand"
 msgstr "Juhoafrický rand"
 
@@ -574,122 +577,122 @@ msgid "Missing digits after decimal point"
 msgstr "Chýbajú číslice za desatinnou čiarkou"
 
 #. Translators: conversion keyword, used e.g. 1 EUR in USD, 1 EUR to USD
-#: lib/equation-lexer.vala:810 src/math-display.vala:754
+#: lib/equation-lexer.vala:810 src/math-display.vala:751
 #: src/math-popover.vala:14
 msgid "in"
 msgstr "v"
 
-#: lib/equation-lexer.vala:810 src/math-display.vala:754
+#: lib/equation-lexer.vala:810 src/math-display.vala:751
 #: src/math-popover.vala:14
 msgid "to"
 msgstr "na"
 
-#: lib/equation-parser.vala:443
+#: lib/equation-parser.vala:486
 #, c-format
 msgid "Function “%s” is missing arguments"
 msgstr "Funkcii „%s” chýbajú argumenty"
 
-#: lib/equation-parser.vala:765 lib/number.vala:586
+#: lib/equation-parser.vala:816 lib/number.vala:759
 msgid "The zeroth root of a number is undefined"
 msgstr "Nultá odmocnina čísla nie je definovaná"
 
-#: lib/equation-parser.vala:1060
+#: lib/equation-parser.vala:1125
 msgid "Mathematics"
 msgstr "Matematické"
 
-#: lib/equation-parser.vala:1061 src/ui/buttons-advanced.blp:1116
+#: lib/equation-parser.vala:1126 src/ui/buttons-advanced.blp:1116
 msgid "Euler’s Number"
 msgstr "Eulerovo číslo"
 
-#: lib/equation-parser.vala:1062
+#: lib/equation-parser.vala:1127
 msgid "Pi"
 msgstr "Pí"
 
-#: lib/equation-parser.vala:1063
+#: lib/equation-parser.vala:1128
 msgid "Tau"
 msgstr "Tau"
 
-#: lib/equation-parser.vala:1064
+#: lib/equation-parser.vala:1129
 msgid "Golden Ratio"
 msgstr "Zlatý rez"
 
-#: lib/equation-parser.vala:1066
+#: lib/equation-parser.vala:1131
 msgid "Electromagnetism"
 msgstr "Elektromagnetizmus"
 
-#: lib/equation-parser.vala:1067
+#: lib/equation-parser.vala:1132
 msgid "Light Speed"
 msgstr "Rýchlosť svetla"
 
-#: lib/equation-parser.vala:1068
+#: lib/equation-parser.vala:1133
 msgid "Elementary Charge"
 msgstr "Elementárny náboj"
 
-#: lib/equation-parser.vala:1069
+#: lib/equation-parser.vala:1134
 msgid "Impedance of Vacuum"
 msgstr "Impedancia vákua"
 
-#: lib/equation-parser.vala:1070
+#: lib/equation-parser.vala:1135
 msgid "Permeability of Vacuum"
 msgstr "Permeabilita vákua"
 
-#: lib/equation-parser.vala:1071
+#: lib/equation-parser.vala:1136
 msgid "Permittivity of Vacuum"
 msgstr "Permitivita vákua"
 
-#: lib/equation-parser.vala:1073
+#: lib/equation-parser.vala:1138
 msgid "Atomic & Nuclear"
 msgstr "Atómové a jadrové"
 
-#: lib/equation-parser.vala:1074
+#: lib/equation-parser.vala:1139
 msgid "Planck’s Constant"
 msgstr "Planckova konštanta"
 
-#: lib/equation-parser.vala:1075
+#: lib/equation-parser.vala:1140
 msgid "Fine-Structure Constant"
 msgstr "Konštanta jemnej štruktúry"
 
-#: lib/equation-parser.vala:1076
+#: lib/equation-parser.vala:1141
 msgid "Electron Mass"
 msgstr "Hmotnosť elektrónu"
 
-#: lib/equation-parser.vala:1077
+#: lib/equation-parser.vala:1142
 msgid "Proton Mass"
 msgstr "Hmotnosť protónu"
 
-#: lib/equation-parser.vala:1079
+#: lib/equation-parser.vala:1144
 msgid "Thermodynamics"
 msgstr "Termodynamické"
 
-#: lib/equation-parser.vala:1080
+#: lib/equation-parser.vala:1145
 msgid "Boltzmann Constant"
 msgstr "Boltzmannova konštanta"
 
-#: lib/equation-parser.vala:1081
+#: lib/equation-parser.vala:1146
 msgid "Atomic Mass Unit"
 msgstr "Atómová hmotnostná jednotka"
 
-#: lib/equation-parser.vala:1082
+#: lib/equation-parser.vala:1147
 msgid "Molar Gas Constant"
 msgstr "Molárna plynová konštanta"
 
-#: lib/equation-parser.vala:1083
+#: lib/equation-parser.vala:1148
 msgid "Stefan-Boltzmann Constant"
 msgstr "Stefanova-Boltzmannova konštanta"
 
-#: lib/equation-parser.vala:1084
+#: lib/equation-parser.vala:1149
 msgid "Avogadro’s Number"
 msgstr "Avogadrova konštanta"
 
-#: lib/equation-parser.vala:1086
+#: lib/equation-parser.vala:1151
 msgid "Gravitation"
 msgstr "Gravitácia"
 
-#: lib/equation-parser.vala:1087
+#: lib/equation-parser.vala:1152
 msgid "Gravitational Constant"
 msgstr "Gravitačná konštanta"
 
-#: lib/equation-parser.vala:1088
+#: lib/equation-parser.vala:1153
 msgid "Earth Acceleration"
 msgstr "Zrýchlenie Zeme"
 
@@ -775,7 +778,7 @@ msgstr "Reálna časť"
 msgid "Imaginary Component"
 msgstr "Imaginárna časť"
 
-#: lib/function-manager.vala:46 src/math-window.vala:155
+#: lib/function-manager.vala:46 src/math-window.vala:158
 msgid "Programming"
 msgstr "Programátorský"
 
@@ -1004,191 +1007,214 @@ msgid "Need an integer to factorize"
 msgstr "Pre rozklad na súčin prvočísel je potrebné celé číslo"
 
 #. Translators: Error displayed when underflow error occured
-#: lib/number.vala:324
+#: lib/number.vala:360
 msgid "Underflow error"
 msgstr "Chyba podtečenia"
 
 #. Translators: Error displayed when overflow error occured
-#: lib/number.vala:329
+#: lib/number.vala:365
 msgid "Overflow error"
 msgstr "Chyba pretečenia"
 
 #. Translators: Error display when attempting to take argument of zero
-#: lib/number.vala:390
+#: lib/number.vala:534
 msgid "Argument not defined for zero"
 msgstr "Argument nie je definovaný pre nulu"
 
-#: lib/number.vala:460
+#: lib/number.vala:605
 msgid "Floor is only defined for real numbers"
 msgstr "Zaokrúhľovanie nadol je definované len pre reálne čísla"
 
-#: lib/number.vala:475
+#: lib/number.vala:620
 msgid "Ceiling is only defined for real numbers"
 msgstr "Zaokrúhľovanie nahor je definované len pre reálne čísla"
 
-#: lib/number.vala:490
+#: lib/number.vala:635
 msgid "Round is only defined for real numbers"
 msgstr "Zaokrúhľovanie je definované len pre reálne čísla"
 
+#: lib/number.vala:671 lib/number.vala:710
+msgid "Exponent is too large"
+msgstr "Exponent je príliš veľký"
+
 #. Translators: Error displayed when attempted to raise 0 to a negative re_exponent
-#: lib/number.vala:524 lib/number.vala:554
+#: lib/number.vala:679 lib/number.vala:718
 msgid "The power of zero is undefined for a negative exponent"
 msgstr "Mocnina nuly nie je definovaná pre záporný exponent"
 
 #. Translators: Error displayed when attempted to raise 0 to power of zero
-#: lib/number.vala:532 lib/number.vala:562
+#: lib/number.vala:687 lib/number.vala:726
 msgid "Zero raised to zero is undefined"
 msgstr "Nula umocnená na nultú nie je definovaná"
 
+#: lib/number.vala:742
+msgid "Root is too large"
+msgstr "Stupeň odmocniny je príliš veľký"
+
 #. Translators: Error displayed when attempting to take logarithm of zero
-#: lib/number.vala:616 lib/number.vala:647
+#: lib/number.vala:789 lib/number.vala:820
 msgid "Logarithm of zero is undefined"
 msgstr "Logaritmus nuly nie je definovaný"
 
-#: lib/number.vala:652
+#: lib/number.vala:825
 msgid "Logarithm with base 0 or 1 is undefined"
 msgstr "Logaritmus so základom 0 alebo 1 nie je definovaný"
 
 #. TODO: Support factorial of complex numbers
-#: lib/number.vala:670
+#: lib/number.vala:846
 msgid "Factorial of complex numbers is not supported"
 msgstr "Faktoriál komplexných čísel nie je podporovaný"
 
 #. Translators: Error displayed when attempted take the factorial of a negative integer
-#: lib/number.vala:677
+#: lib/number.vala:853
 msgid "Factorial is undefined for negative integers"
 msgstr "Faktoriál nie je definovaný pre záporné celé čísla"
 
+#: lib/number.vala:857
+msgid "Factorial is too large"
+msgstr "Číslo na výpočet faktoriálu je príliš veľké"
+
 #. Translators: Error displayed attempted to divide by zero
-#: lib/number.vala:728
+#: lib/number.vala:928
 msgid "Division by zero is undefined"
 msgstr "Delenie nulou nie je definované"
 
 #. Translators: Error displayed when attempting to do a modulus division on complex numbers
-#: lib/number.vala:749
+#: lib/number.vala:953
 msgid "Modulus division is only defined for real numbers"
 msgstr "Zvyšok po delení je definovaný len pre reálne čísla"
 
+#: lib/number.vala:977
+msgid "Modular exponent is too large"
+msgstr "Modulárny exponent je príliš veľký"
+
 #. Translators: Error displayed when tangent value is undefined
-#: lib/number.vala:829
+#: lib/number.vala:1046
 msgid ""
 "Tangent is undefined for angles that are multiples of π (180°) from π∕2 (90°)"
 msgstr ""
 "Tangens nie je definovaný pre uhly, ktoré sú násobkami π (180°) od π∕2 (90°)"
 
 #. Translators: Error displayed when inverse sine value is undefined
-#: lib/number.vala:848
+#: lib/number.vala:1065
 msgid "Inverse sine is undefined for values outside [-1, 1]"
 msgstr "Inverzný sínus nie je definovaný pre hodnoty mimo interval [-1, 1]"
 
 #. Translators: Error displayed when inverse cosine value is undefined
-#: lib/number.vala:865
+#: lib/number.vala:1082
 msgid "Inverse cosine is undefined for values outside [-1, 1]"
 msgstr "Inverzný kosínus nie je definovaný pre hodnoty mimo interval [-1, 1]"
 
 #. Translators: Error displayed when trying to calculate undefined atan(i) or atan (-i)
-#: lib/number.vala:883
+#: lib/number.vala:1100
 msgid "Inverse tangent is undefined for values i and -i"
 msgstr "Inverzný tangens nie je definovaný pre hodnoty i a -i"
 
 #. Translators: Error displayed when inverse hyperbolic cosine value is undefined
-#: lib/number.vala:934
+#: lib/number.vala:1151
 msgid "Inverse hyperbolic cosine is undefined for values less than one"
 msgstr ""
 "Inverzný hyperbolický kosínus nie je definovaný pre hodnoty menšie ako jedna"
 
 #. Translators: Error displayed when inverse hyperbolic tangent value is undefined
-#: lib/number.vala:950
+#: lib/number.vala:1167
 msgid "Inverse hyperbolic tangent is undefined for values outside [-1, 1]"
 msgstr ""
 "Inverzný hyperbolický tangens nie je definovaný pre hodnoty mimo interval "
 "[-1, 1]"
 
 #. Translators: Error displayed when bitwise AND attempted on non-integer values
-#: lib/number.vala:965
+#: lib/number.vala:1185
 msgid "Bitwise AND is only defined for non-negative integers"
 msgstr "Logický súčin AND je definovaný len pre nezáporné celé čísla"
 
 #. Translators: Error displayed when bitwise NAND attempted on non-integer values
-#: lib/number.vala:978
+#: lib/number.vala:1201
 msgid "Bitwise NAND is only defined for non-negative integers"
 msgstr "Negovaný logický súčin NAND je definovaný len pre nezáporné celé čísla"
 
 #. Translators: Error displayed when bitwise OR attempted on non-integer values
-#: lib/number.vala:991
+#: lib/number.vala:1217
 msgid "Bitwise OR is only defined for non-negative integers"
 msgstr "Logický súčet OR je definovaný len pre nezáporné celé čísla"
 
 #. Translators: Error displayed when bitwise NOR attempted on non-integer values
-#: lib/number.vala:1004
+#: lib/number.vala:1233
 msgid "Bitwise NOR is only defined for non-negative integers"
 msgstr "Negovaný logický súčet NOR je definovaný len pre nezáporné celé čísla"
 
 #. Translators: Error displayed when bitwise XOR attempted on non-integer values
-#: lib/number.vala:1017
+#: lib/number.vala:1249
 msgid "Bitwise XOR is only defined for non-negative integers"
-msgstr "Exkluzívny logický súčet XOR je definovaný len pre nezáporné celé čísla"
+msgstr ""
+"Exkluzívny logický súčet XOR je definovaný len pre nezáporné celé čísla"
 
 #. Translators: Error displayed when bitwise XNOR attempted on non-integer values
-#: lib/number.vala:1030
+#: lib/number.vala:1265
 msgid "Bitwise XNOR is only defined for non-negative integers"
-msgstr "Negovaný exkluzívny logický súčet XNOR je definovaný len pre nezáporné celé čísla"
+msgstr ""
+"Negovaný exkluzívny logický súčet XNOR je definovaný len pre nezáporné celé "
+"čísla"
 
 #. Translators: Error displayed when bitwise NOT attempted on non-integer values
-#: lib/number.vala:1043
+#: lib/number.vala:1281
 msgid "Bitwise NOT is only defined for non-negative integers"
 msgstr "Logická negácia NOT je definovaná len pre nezáporné celé čísla"
 
 #. Translators: Error displayed when bit shift attempted on non-integer values
-#: lib/number.vala:1105
+#: lib/number.vala:1343
 msgid "Shift is only possible on integers"
 msgstr "Posun je možný len pre celé čísla"
 
-#: lib/number.vala:1110 lib/number.vala:1138 lib/number.vala:1584
+#: lib/number.vala:1348 lib/number.vala:1376 lib/number.vala:1880
 msgid "Overflow. Try a bigger word size"
 msgstr "Pretečenie. Skúste väčšiu veľkosť slova"
 
-#: lib/number.vala:1121
+#: lib/number.vala:1359
 msgid "Two’s complement is only defined for non-negative integers"
 msgstr "Dvojkový doplnok je definovaný len pre nezáporné celé čísla"
 
-#: lib/number.vala:1133
+#: lib/number.vala:1371
 msgid "Swap endianness is only possible on integers"
 msgstr "Prehodenie endianity je možné len pre celé čísla"
 
-#: lib/number.vala:1161
+#: lib/number.vala:1402
 msgid "Combination is only defined for non-negative integers"
 msgstr "Kombinácia je definovaná len pre nezáporné celé čísla"
 
-#: lib/number.vala:1166
+#: lib/number.vala:1407
 msgid "Combination is undefined if n is less than r"
 msgstr "Kombinácia nie je definovaná, ak n je menšie ako r"
 
-#: lib/number.vala:1179
+#: lib/number.vala:1431
 msgid "Permutation is only defined for non-negative integers"
 msgstr "Permutácia je definovaná len pre nezáporné celé čísla"
 
-#: lib/number.vala:1184
+#: lib/number.vala:1436
 msgid "Permutation is undefined if n is less than r"
 msgstr "Permutácia nie je definovaná, ak n je menšie ako r"
 
-#: lib/number.vala:1205
+#: lib/number.vala:1443 lib/number.vala:1444
+msgid "Permutation is too large"
+msgstr "Počet prvkov permutácie je príliš veľký"
+
+#: lib/number.vala:1469
 msgid "Greatest common divisor is only defined for integers"
 msgstr "Najväčší spoločný deliteľ je definovaný len pre celé čísla"
 
-#: lib/number.vala:1225
+#: lib/number.vala:1492
 msgid "Least common multiple is only defined for integers"
 msgstr "Najmenší spoločný násobok je definovaný len pre celé čísla"
 
-#: lib/number.vala:1282
+#: lib/number.vala:1557
 msgid "Median is only defined for real numbers"
 msgstr "Medián je definovaný len pre reálne čísla"
 
-#: lib/number.vala:1302
+#: lib/number.vala:1577
 msgid "Minimum value is only defined for real numbers"
 msgstr "Minimálna hodnota je definovaná len pre reálne čísla"
 
-#: lib/number.vala:1319
+#: lib/number.vala:1594
 msgid "Maximum value is only defined for real numbers"
 msgstr "Maximálna hodnota je definovaná len pre reálne čísla"
 
@@ -1208,11 +1234,12 @@ msgstr "Medzinárodný menový fond"
 msgid "United Nations Treasury"
 msgstr "Pokladnica OSN"
 
-#: lib/serializer.vala:359 lib/serializer.vala:397
+#: lib/serializer.vala:359 lib/serializer.vala:409
 msgid ""
 "The result is too long to display in fixed format. Try other result formats"
 msgstr ""
-"Výsledok je príliš dlhý na zobrazenie v pevnom formáte. Skúste iné formáty výsledku."
+"Výsledok je príliš dlhý na zobrazenie v pevnom formáte. Skúste iné formáty "
+"výsledku."
 
 #: lib/unit.vala:29
 msgid "Angle"
@@ -2449,15 +2476,15 @@ msgstr "Desiatková"
 msgid "Hexadecimal"
 msgstr "Šestnástková"
 
-#: search-provider/search-provider.vala:206
+#: search-provider/search-provider.vala:200
 msgid "Open in Calculator"
 msgstr "Otvoriť v Kalkulačke"
 
-#: search-provider/search-provider.vala:239
+#: search-provider/search-provider.vala:233
 msgid "Result copied"
 msgstr "Výsledok bol skopírovaný"
 
-#: search-provider/search-provider.vala:240
+#: search-provider/search-provider.vala:234
 msgid "Result was copied successfully"
 msgstr "Výsledok bol úspešne skopírovaný"
 
@@ -2509,13 +2536,13 @@ msgid "Show release version"
 msgstr "Zobrazí verziu vydania"
 
 #. Application Copyrights for the calculator authors
-#: src/gnome-calculator.vala:291
+#: src/gnome-calculator.vala:313
 #, c-format
 msgid "© 1986–%d The Calculator authors"
 msgstr "© 1986–%d Autori programu Kalkulačka"
 
 #. The translator credits. Please translate this with your name (s).
-#: src/gnome-calculator.vala:297
+#: src/gnome-calculator.vala:319
 msgid "translator-credits"
 msgstr ""
 "Marcel Telka <marcel@telka.sk>\n"
@@ -2524,24 +2551,24 @@ msgstr ""
 "Dušan Kazik <prescott66@gmail.com>\n"
 "Jose Riha <jose1711@gmail.com>"
 
-#: src/gnome-calculator.vala:301
+#: src/gnome-calculator.vala:323
 msgid "Exchange Rate Data Providers"
 msgstr "Poskytovatelia údajov o výmenných kurzoch mien"
 
-#: src/gnome-calculator.vala:301
+#: src/gnome-calculator.vala:323
 #, c-format
 msgid "Exchange rates data by %s"
 msgstr "Údaje o výmenných kurzoch mien podľa %s"
 
-#: src/gnome-calculator.vala:309
+#: src/gnome-calculator.vala:331
 msgid "Close All?"
 msgstr "Zavrieť všetko?"
 
-#: src/gnome-calculator.vala:309
+#: src/gnome-calculator.vala:331
 msgid "Are you sure you want to close all open windows?"
 msgstr "Naozaj chcete zavrieť všetky otvorené okná?"
 
-#: src/gnome-calculator.vala:310 src/ui/buttons-financial.blp:897
+#: src/gnome-calculator.vala:332 src/ui/buttons-financial.blp:897
 #: src/ui/buttons-financial.blp:953 src/ui/buttons-financial.blp:1009
 #: src/ui/buttons-financial.blp:1065 src/ui/buttons-financial.blp:1115
 #: src/ui/buttons-financial.blp:1171 src/ui/buttons-financial.blp:1227
@@ -2550,27 +2577,27 @@ msgstr "Naozaj chcete zavrieť všetky otvorené okná?"
 msgid "_Cancel"
 msgstr "_Zrušiť"
 
-#: src/gnome-calculator.vala:311
+#: src/gnome-calculator.vala:333
 msgid "Close _All"
 msgstr "Za_vrieť všetko"
 
-#: src/math-converter.vala:612 src/math-converter.vala:630
+#: src/math-converter.vala:608 src/math-converter.vala:626
 msgid "Error"
 msgstr "Chyba"
 
-#: src/math-display.vala:694
+#: src/math-display.vala:691
 msgid "Defined Functions"
 msgstr "Definované funkcie"
 
-#: src/math-display.vala:742
+#: src/math-display.vala:739
 msgid "Built-in Keywords"
 msgstr "Vstavané kľúčové slová"
 
-#: src/math-display.vala:794
+#: src/math-display.vala:791
 msgid "Defined Currencies"
 msgstr "Definované meny"
 
-#: src/math-display.vala:843
+#: src/math-display.vala:840
 msgid "Defined Variables"
 msgstr "Definované premenné"
 
@@ -2590,11 +2617,11 @@ msgstr "Názov funkcie nemôže začínať číslicou"
 msgid "Function name can only contain digits, letters and underscores"
 msgstr "Názov funkcie môže obsahovať iba číslice, písmená a podčiarkovníky"
 
-#: src/math-popover.vala:110
+#: src/math-popover.vala:116
 msgid "Edit"
 msgstr "Upraviť"
 
-#: src/math-popover.vala:120
+#: src/math-popover.vala:126
 msgid "Delete"
 msgstr "Odstrániť"
 
@@ -2654,23 +2681,23 @@ msgstr "Názov premennej nemôže začínať číslicou"
 msgid "Variable name can only contain digits, letters and underscores"
 msgstr "Názov premennej môže obsahovať iba číslice, písmená a podčiarkovníky"
 
-#: src/math-window.vala:137
+#: src/math-window.vala:140
 msgid "Basic"
 msgstr "Základný"
 
-#: src/math-window.vala:143
+#: src/math-window.vala:146
 msgid "Advanced"
 msgstr "Rozšírený"
 
-#: src/math-window.vala:149 src/ui/math-window.blp:152
+#: src/math-window.vala:152 src/ui/math-window.blp:152
 msgid "Financial"
 msgstr "Finančný"
 
-#: src/math-window.vala:161
+#: src/math-window.vala:164
 msgid "Keyboard"
 msgstr "Klávesnica"
 
-#: src/math-window.vala:167
+#: src/math-window.vala:170
 msgid "Conversion"
 msgstr "Prevod"
 
@@ -3263,7 +3290,8 @@ msgstr "Výmenné kurzy sa nenačítali"
 msgid ""
 "<a href=\"r:///\">Refresh rates</a> or change refresh interval in preferences"
 msgstr ""
-"<a href=\"r:///\">Obnoviť kurzy</a> alebo zmeniť interval obnovy v predvoľbách"
+"<a href=\"r:///\">Obnoviť kurzy</a> alebo zmeniť interval obnovy v "
+"predvoľbách"
 
 #: src/ui/math-converter.blp:141
 msgid "_Copy"
@@ -3277,11 +3305,11 @@ msgstr "_Vložiť"
 msgid "Function name"
 msgstr "Názov funkcie"
 
-#: src/ui/math-function-popover.blp:57
+#: src/ui/math-function-popover.blp:60
 msgid "Select no. of arguments"
 msgstr "Vyberte počet argumentov"
 
-#: src/ui/math-function-popover.blp:62
+#: src/ui/math-function-popover.blp:65
 msgid "Add function"
 msgstr "Pridať funkciu"
 
@@ -3592,7 +3620,7 @@ msgid "Variable name"
 msgstr "Názov premennej"
 
 # tooltip
-#: src/ui/math-variable-popover.blp:67
+#: src/ui/math-variable-popover.blp:70
 msgid "Store value into existing or new variable"
 msgstr "Uloží hodnotu do existujúcej alebo novej premennej"
 
@@ -3683,6 +3711,18 @@ msgstr "Zopakovať"
 #: src/ui/math-window.blp:161
 msgid "Main Menu"
 msgstr "Hlavná ponuka"
+
+#~ msgid "Bulgarian Lev"
+#~ msgstr "Bulharský lev"
+
+#~ msgid "CFA Franc"
+#~ msgstr "Frank CFA"
+
+#~ msgid "Estonian Kroon"
+#~ msgstr "Estónska koruna"
+
+#~ msgid "Croatian Kuna"
+#~ msgstr "Chorvátska kuna"
 
 #~ msgid "Show Thousands Separators"
 #~ msgstr "Zobraziť oddeľovač tisícov"
